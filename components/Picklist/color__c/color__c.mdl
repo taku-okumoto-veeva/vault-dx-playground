@@ -553,6 +553,7 @@ RECREATE Picklist color__c (
    Picklistentry(@Picklistentry/f7941d_bg__c.mdl),
    Picklistentry(@Picklistentry/burgundy_tp__c.mdl),
    Picklistentry(@Picklistentry/jt_oceanblue__c.mdl),
+   Picklistentry(@Picklistentry/light_green__c.mdl),
    system_managed(false),
    order_type('order_asc__sys')
 );
