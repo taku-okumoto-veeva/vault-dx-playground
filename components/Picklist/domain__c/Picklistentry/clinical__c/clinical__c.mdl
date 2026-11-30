@@ -1,0 +1,5 @@
+Picklistentry clinical__c (
+   value('Clinical'),
+   order(0),
+   active(true)
+);

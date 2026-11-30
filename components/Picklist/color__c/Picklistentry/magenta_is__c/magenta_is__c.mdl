@@ -1,0 +1,5 @@
+Picklistentry magenta_is__c (
+   value('Magenta IS'),
+   order(197),
+   active(false)
+);

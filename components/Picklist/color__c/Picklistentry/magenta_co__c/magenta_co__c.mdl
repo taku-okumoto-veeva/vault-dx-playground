@@ -1,0 +1,5 @@
+Picklistentry magenta_co__c (
+   value('Magenta CO'),
+   order(196),
+   active(false)
+);

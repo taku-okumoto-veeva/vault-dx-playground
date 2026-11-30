@@ -1,0 +1,5 @@
+Picklistentry violet_kr__c (
+   value('Violet KR'),
+   order(468),
+   active(false)
+);

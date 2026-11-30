@@ -1,0 +1,5 @@
+Picklistentry magenta_mhs__c (
+   value('Magenta MHS'),
+   order(200),
+   active(true)
+);

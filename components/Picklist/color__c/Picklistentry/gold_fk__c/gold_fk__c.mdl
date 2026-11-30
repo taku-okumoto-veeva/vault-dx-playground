@@ -1,0 +1,5 @@
+Picklistentry gold_fk__c (
+   value('Gold FK'),
+   order(519),
+   active(false)
+);

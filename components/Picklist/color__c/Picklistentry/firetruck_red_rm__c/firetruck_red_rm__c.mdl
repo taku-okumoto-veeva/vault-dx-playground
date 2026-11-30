@@ -1,0 +1,5 @@
+Picklistentry firetruck_red_rm__c (
+   value('Firetruck Red RM'),
+   order(115),
+   active(false)
+);

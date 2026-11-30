@@ -1,0 +1,5 @@
+Picklistentry sunshine_kjl__c (
+   value('Sunshine KJL'),
+   order(376),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry gemini_code_assist__c (
+   value('Gemini Code Assist'),
+   order(7),
+   active(true)
+);

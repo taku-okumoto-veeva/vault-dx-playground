@@ -1,0 +1,6 @@
+Message system_managed__sys (
+   label(),
+   active(true),
+   default_value('System Managed'),
+   system_managed(true)
+);

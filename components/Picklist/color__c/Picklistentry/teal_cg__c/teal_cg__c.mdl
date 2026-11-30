@@ -1,0 +1,5 @@
+Picklistentry teal_cg__c (
+   value('Teal CG'),
+   order(397),
+   active(false)
+);

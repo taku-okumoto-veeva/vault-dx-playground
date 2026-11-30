@@ -1,0 +1,5 @@
+Picklistentry green_gss__c (
+   value('Green GSS'),
+   order(139),
+   active(false)
+);

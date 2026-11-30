@@ -1,0 +1,5 @@
+Picklistentry teal_ap__c (
+   value('Teal AP'),
+   order(390),
+   active(false)
+);

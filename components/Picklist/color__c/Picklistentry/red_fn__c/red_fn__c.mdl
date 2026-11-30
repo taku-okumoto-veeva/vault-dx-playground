@@ -1,0 +1,5 @@
+Picklistentry red_fn__c (
+   value('Red FN'),
+   order(536),
+   active(false)
+);

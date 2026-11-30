@@ -1,0 +1,5 @@
+Picklistentry purple_sb__c (
+   value('Purple SB'),
+   order(305),
+   active(true)
+);

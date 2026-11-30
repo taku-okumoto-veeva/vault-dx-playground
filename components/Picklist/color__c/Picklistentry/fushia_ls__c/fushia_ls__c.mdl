@@ -1,0 +1,5 @@
+Picklistentry fushia_ls__c (
+   value('Fushia LS'),
+   order(125),
+   active(false)
+);

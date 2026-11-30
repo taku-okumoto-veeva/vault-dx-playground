@@ -1,0 +1,6 @@
+Message api_name__sys (
+   label(),
+   active(true),
+   default_value('API Name'),
+   system_managed(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry baby_pink_pj__c (
+   value('Baby Pink PJ'),
+   order(533),
+   active(false)
+);

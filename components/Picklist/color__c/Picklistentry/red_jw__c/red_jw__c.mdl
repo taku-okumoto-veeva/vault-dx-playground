@@ -1,0 +1,5 @@
+Picklistentry red_jw__c (
+   value('Red JW'),
+   order(324),
+   active(false)
+);

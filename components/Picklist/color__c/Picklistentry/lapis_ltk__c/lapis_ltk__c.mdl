@@ -1,0 +1,5 @@
+Picklistentry lapis_ltk__c (
+   value('Lapis LTK'),
+   order(169),
+   active(false)
+);

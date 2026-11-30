@@ -1,0 +1,5 @@
+Picklistentry baby_blue_mc__c (
+   value('Baby Blue MC'),
+   order(523),
+   active(false)
+);

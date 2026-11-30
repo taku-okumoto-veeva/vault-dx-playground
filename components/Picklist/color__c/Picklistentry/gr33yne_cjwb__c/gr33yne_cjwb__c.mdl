@@ -1,0 +1,5 @@
+Picklistentry gr33yne_cjwb__c (
+   value('GR33yne_CJWB'),
+   order(132),
+   active(false)
+);

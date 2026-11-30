@@ -1,0 +1,5 @@
+Picklistentry yellowish_blue_dave__c (
+   value('Yellowish Blue DAVE'),
+   order(481),
+   active(false)
+);

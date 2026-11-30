@@ -1,0 +1,5 @@
+Picklistentry yellow_jr__c (
+   value('Yellow JR'),
+   order(476),
+   active(true)
+);

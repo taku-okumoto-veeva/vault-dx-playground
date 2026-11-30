@@ -1,0 +1,5 @@
+Picklistentry racing_green_al__c (
+   value('Racing Green AL'),
+   order(311),
+   active(false)
+);

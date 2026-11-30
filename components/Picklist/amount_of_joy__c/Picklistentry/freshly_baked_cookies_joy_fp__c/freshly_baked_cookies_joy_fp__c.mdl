@@ -1,0 +1,5 @@
+Picklistentry freshly_baked_cookies_joy_fp__c (
+   value('Freshly Baked Cookies Joy FP'),
+   order(13),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry light_turquoise_fd__c (
+   value('Light Turquoise FD'),
+   order(183),
+   active(false)
+);

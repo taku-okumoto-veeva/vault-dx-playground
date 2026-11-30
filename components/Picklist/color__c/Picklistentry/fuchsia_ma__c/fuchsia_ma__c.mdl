@@ -1,0 +1,5 @@
+Picklistentry fuchsia_ma__c (
+   value('Fuchsia MA'),
+   order(122),
+   active(false)
+);

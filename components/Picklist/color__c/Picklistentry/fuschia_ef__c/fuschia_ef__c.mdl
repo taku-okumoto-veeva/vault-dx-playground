@@ -1,0 +1,5 @@
+Picklistentry fuschia_ef__c (
+   value('Fuschia EF'),
+   order(507),
+   active(false)
+);

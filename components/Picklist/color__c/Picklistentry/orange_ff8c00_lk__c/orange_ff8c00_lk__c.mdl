@@ -1,0 +1,5 @@
+Picklistentry orange_ff8c00_lk__c (
+   value('Orange #FF8C00 LK'),
+   order(249),
+   active(false)
+);

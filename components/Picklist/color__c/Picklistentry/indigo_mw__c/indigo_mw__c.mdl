@@ -1,0 +1,5 @@
+Picklistentry indigo_mw__c (
+   value('Indigo MW'),
+   order(160),
+   active(true)
+);

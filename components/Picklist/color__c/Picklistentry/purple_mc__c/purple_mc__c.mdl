@@ -1,0 +1,5 @@
+Picklistentry purple_mc__c (
+   value('Purple MC'),
+   order(301),
+   active(true)
+);

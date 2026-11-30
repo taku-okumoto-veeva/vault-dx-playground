@@ -1,0 +1,5 @@
+Picklistentry teal_sg__c (
+   value('Teal SG'),
+   order(431),
+   active(false)
+);

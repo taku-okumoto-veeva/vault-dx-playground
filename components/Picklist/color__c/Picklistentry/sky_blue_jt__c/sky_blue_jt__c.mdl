@@ -1,0 +1,5 @@
+Picklistentry sky_blue_jt__c (
+   value('Sky Blue JT'),
+   order(484),
+   active(false)
+);

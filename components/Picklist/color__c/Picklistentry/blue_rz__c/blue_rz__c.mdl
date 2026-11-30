@@ -1,0 +1,5 @@
+Picklistentry blue_rz__c (
+   value('Blue RZ'),
+   order(41),
+   active(false)
+);

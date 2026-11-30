@@ -1,0 +1,5 @@
+Picklistentry teal_gm__c (
+   value('Teal G.M.'),
+   order(405),
+   active(false)
+);

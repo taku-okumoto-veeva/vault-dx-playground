@@ -1,0 +1,5 @@
+Picklistentry green_at__c (
+   value('Green AT'),
+   order(514),
+   active(false)
+);

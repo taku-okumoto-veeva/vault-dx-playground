@@ -1,0 +1,5 @@
+Picklistentry mother_of_pearl_rv__c (
+   value('Mother of Pearl RV'),
+   order(224),
+   active(false)
+);

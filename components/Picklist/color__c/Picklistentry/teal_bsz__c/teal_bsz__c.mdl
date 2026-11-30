@@ -1,0 +1,5 @@
+Picklistentry teal_bsz__c (
+   value('Teal BSZ'),
+   order(402),
+   active(false)
+);

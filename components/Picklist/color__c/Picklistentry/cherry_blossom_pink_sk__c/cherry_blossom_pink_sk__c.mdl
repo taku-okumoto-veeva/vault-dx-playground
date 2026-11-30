@@ -1,0 +1,5 @@
+Picklistentry cherry_blossom_pink_sk__c (
+   value('Cherry Blossom Pink SK'),
+   order(76),
+   active(false)
+);

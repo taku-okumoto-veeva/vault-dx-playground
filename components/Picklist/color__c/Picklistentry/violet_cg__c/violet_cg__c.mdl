@@ -1,0 +1,5 @@
+Picklistentry violet_cg__c (
+   value('Violet CG'),
+   order(465),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry indigo_11_jc__c (
+   value('Indigo 11 - JC'),
+   order(158),
+   active(false)
+);

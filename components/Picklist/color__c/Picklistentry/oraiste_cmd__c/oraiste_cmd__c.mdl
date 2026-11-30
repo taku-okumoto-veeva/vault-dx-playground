@@ -1,0 +1,5 @@
+Picklistentry oraiste_cmd__c (
+   value('Oraiste CMD'),
+   order(247),
+   active(true)
+);

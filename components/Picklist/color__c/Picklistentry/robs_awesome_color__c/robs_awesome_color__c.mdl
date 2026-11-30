@@ -1,0 +1,5 @@
+Picklistentry robs_awesome_color__c (
+   value('Rob''s Awesome Color'),
+   order(333),
+   active(false)
+);

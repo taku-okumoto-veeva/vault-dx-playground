@@ -1,0 +1,5 @@
+Picklistentry sky_blue_se__c (
+   value('Sky Blue SE'),
+   order(372),
+   active(false)
+);

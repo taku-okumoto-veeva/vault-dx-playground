@@ -1,0 +1,5 @@
+Picklistentry fluorescent_red_mm__c (
+   value('Fluorescent Red MM'),
+   order(116),
+   active(false)
+);

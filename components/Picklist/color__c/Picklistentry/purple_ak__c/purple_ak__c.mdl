@@ -1,0 +1,5 @@
+Picklistentry purple_ak__c (
+   value('Purple AK'),
+   order(292),
+   active(false)
+);

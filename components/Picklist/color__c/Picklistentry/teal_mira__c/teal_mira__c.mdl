@@ -1,0 +1,5 @@
+Picklistentry teal_mira__c (
+   value('Teal MiRa'),
+   order(421),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry verde_kb__c (
+   value('Verde - KB'),
+   order(464),
+   active(false)
+);

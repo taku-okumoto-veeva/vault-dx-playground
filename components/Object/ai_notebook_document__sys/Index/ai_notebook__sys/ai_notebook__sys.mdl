@@ -1,0 +1,5 @@
+Index ai_notebook__sys (
+   description(),
+   fields('ai_notebook__sys'),
+   label('Notebook')
+);

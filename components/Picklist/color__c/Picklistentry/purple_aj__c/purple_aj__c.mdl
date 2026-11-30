@@ -1,0 +1,5 @@
+Picklistentry purple_aj__c (
+   value('Purple AJ'),
+   order(291),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry navy_blue_er__c (
+   value('Navy Blue ER'),
+   order(231),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry butter_yellow_lh__c (
+   value('Butter Yellow LH'),
+   order(64),
+   active(false)
+);

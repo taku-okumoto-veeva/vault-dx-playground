@@ -1,0 +1,5 @@
+Picklistentry olive_green_jk__c (
+   value('Olive Green JK'),
+   order(243),
+   active(false)
+);

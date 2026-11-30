@@ -1,0 +1,5 @@
+Picklistentry sunset_orange_as__c (
+   value('Sunset Orange AS'),
+   order(488),
+   active(false)
+);

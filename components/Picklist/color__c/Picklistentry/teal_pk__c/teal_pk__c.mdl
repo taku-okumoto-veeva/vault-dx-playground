@@ -1,0 +1,5 @@
+Picklistentry teal_pk__c (
+   value('Teal PK'),
+   order(427),
+   active(false)
+);

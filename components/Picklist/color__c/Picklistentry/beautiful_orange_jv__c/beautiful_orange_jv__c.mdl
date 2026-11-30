@@ -1,0 +1,5 @@
+Picklistentry beautiful_orange_jv__c (
+   value('Beautiful Orange JV'),
+   order(18),
+   active(false)
+);

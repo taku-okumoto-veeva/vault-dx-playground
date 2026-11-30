@@ -1,0 +1,5 @@
+Picklistentry neon_orange_jw__c (
+   value('Neon Orange JW'),
+   order(235),
+   active(false)
+);

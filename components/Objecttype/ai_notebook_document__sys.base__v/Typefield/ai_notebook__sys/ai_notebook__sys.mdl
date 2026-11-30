@@ -1,0 +1,4 @@
+Typefield ai_notebook__sys (
+   source('standard'),
+   required(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry pastel_blue_lk__c (
+   value('Pastel Blue LK'),
+   order(513),
+   active(false)
+);

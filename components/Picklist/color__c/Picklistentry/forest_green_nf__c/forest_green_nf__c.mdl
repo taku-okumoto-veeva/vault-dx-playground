@@ -1,0 +1,5 @@
+Picklistentry forest_green_nf__c (
+   value('Pine Green NF'),
+   order(263),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry pine_green_lk__c (
+   value('Pine Green LK'),
+   order(264),
+   active(false)
+);

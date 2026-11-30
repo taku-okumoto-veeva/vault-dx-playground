@@ -1,0 +1,5 @@
+Picklistentry bronze_el__c (
+   value('Bronze EL'),
+   order(52),
+   active(false)
+);

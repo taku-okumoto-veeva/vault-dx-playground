@@ -1,0 +1,5 @@
+Picklistentry pink_zsp__c (
+   value('Pink ZSP'),
+   order(285),
+   active(false)
+);

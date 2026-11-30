@@ -1,0 +1,5 @@
+Picklistentry brown_iv__c (
+   value('Brown IV'),
+   order(546),
+   active(false)
+);

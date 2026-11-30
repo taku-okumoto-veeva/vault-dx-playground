@@ -1,0 +1,5 @@
+Picklistentry teal_pmt__c (
+   value('Teal PMT'),
+   order(430),
+   active(false)
+);

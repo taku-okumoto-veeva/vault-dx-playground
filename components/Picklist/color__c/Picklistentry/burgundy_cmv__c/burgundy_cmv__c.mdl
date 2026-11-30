@@ -1,0 +1,5 @@
+Picklistentry burgundy_cmv__c (
+   value('Burgundy CMV'),
+   order(56),
+   active(false)
+);

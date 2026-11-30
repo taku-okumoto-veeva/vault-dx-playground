@@ -1,0 +1,5 @@
+Picklistentry coral_kg__c (
+   value('Coral KG'),
+   order(82),
+   active(false)
+);

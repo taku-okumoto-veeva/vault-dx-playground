@@ -1,0 +1,5 @@
+Picklistentry coral_mw__c (
+   value('Coral MW'),
+   order(83),
+   active(false)
+);

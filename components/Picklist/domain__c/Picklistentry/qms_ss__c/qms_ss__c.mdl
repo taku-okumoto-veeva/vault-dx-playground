@@ -1,0 +1,5 @@
+Picklistentry qms_ss__c (
+   value('QMS SS'),
+   order(7),
+   active(false)
+);

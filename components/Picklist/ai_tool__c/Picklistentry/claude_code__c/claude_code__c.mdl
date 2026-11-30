@@ -1,0 +1,5 @@
+Picklistentry claude_code__c (
+   value('Claude Code'),
+   order(5),
+   active(true)
+);

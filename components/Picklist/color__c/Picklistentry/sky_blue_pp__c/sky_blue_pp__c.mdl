@@ -1,0 +1,5 @@
+Picklistentry sky_blue_pp__c (
+   value('Sky Blue PP'),
+   order(532),
+   active(false)
+);

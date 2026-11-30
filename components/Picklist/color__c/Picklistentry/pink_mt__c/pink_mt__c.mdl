@@ -1,0 +1,5 @@
+Picklistentry pink_mt__c (
+   value('Pink MT'),
+   order(283),
+   active(false)
+);

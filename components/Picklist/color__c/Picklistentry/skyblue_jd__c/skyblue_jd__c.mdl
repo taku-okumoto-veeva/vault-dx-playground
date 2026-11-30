@@ -1,0 +1,5 @@
+Picklistentry skyblue_jd__c (
+   value('Skyblue JD'),
+   order(373),
+   active(false)
+);

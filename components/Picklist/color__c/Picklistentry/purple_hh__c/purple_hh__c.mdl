@@ -1,0 +1,5 @@
+Picklistentry purple_hh__c (
+   value('Purple HH'),
+   order(300),
+   active(false)
+);

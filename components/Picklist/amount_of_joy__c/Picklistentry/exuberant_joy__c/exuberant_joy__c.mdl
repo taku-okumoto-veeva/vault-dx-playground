@@ -1,0 +1,5 @@
+Picklistentry exuberant_joy__c (
+   value('Exuberant Joy'),
+   order(2),
+   active(true)
+);

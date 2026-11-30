@@ -1,0 +1,5 @@
+Picklistentry sunny_yellow_at__c (
+   value('Sunny Yellow AT'),
+   order(14),
+   active(false)
+);

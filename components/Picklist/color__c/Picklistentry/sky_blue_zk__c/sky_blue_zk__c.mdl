@@ -1,0 +1,5 @@
+Picklistentry sky_blue_zk__c (
+   value('Sky Blue ZK'),
+   order(485),
+   active(false)
+);

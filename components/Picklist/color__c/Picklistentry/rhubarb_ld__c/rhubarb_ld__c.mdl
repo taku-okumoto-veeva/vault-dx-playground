@@ -1,0 +1,5 @@
+Picklistentry rhubarb_ld__c (
+   value('Rhubarb LD'),
+   order(332),
+   active(false)
+);

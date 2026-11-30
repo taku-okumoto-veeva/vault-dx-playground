@@ -1,0 +1,5 @@
+Picklistentry this_is_a_serious_new_entry__c (
+   value('this is a serious new entry'),
+   order(9),
+   active(false)
+);

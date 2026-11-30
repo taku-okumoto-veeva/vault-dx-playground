@@ -1,0 +1,5 @@
+Picklistentry blue_sc__c (
+   value('Blue SC'),
+   order(42),
+   active(false)
+);

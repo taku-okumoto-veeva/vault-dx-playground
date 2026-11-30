@@ -1,0 +1,5 @@
+Picklistentry turquoise_se__c (
+   value('Turquoise SE'),
+   order(452),
+   active(false)
+);

@@ -1,0 +1,19 @@
+RECREATE Picklist ai_tool__c (
+   label('AI Tool'),
+   active(true),
+   Picklistentry(@Picklistentry/gemini_chat__c.mdl),
+   Picklistentry(@Picklistentry/gemini_gems__c.mdl),
+   Picklistentry(@Picklistentry/gemini_notebook__c.mdl),
+   Picklistentry(@Picklistentry/claude_chat__c.mdl),
+   Picklistentry(@Picklistentry/claude_cowork__c.mdl),
+   Picklistentry(@Picklistentry/claude_code__c.mdl),
+   Picklistentry(@Picklistentry/google_ai_studio__c.mdl),
+   Picklistentry(@Picklistentry/gemini_code_assist__c.mdl),
+   Picklistentry(@Picklistentry/gemini_api__c.mdl),
+   Picklistentry(@Picklistentry/test_helo_hb__c.mdl),
+   Picklistentry(@Picklistentry/chartreuse_jh__c.mdl),
+   Picklistentry(@Picklistentry/blah_tool_ji__c.mdl),
+   Picklistentry(@Picklistentry/orange_jt__c.mdl),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

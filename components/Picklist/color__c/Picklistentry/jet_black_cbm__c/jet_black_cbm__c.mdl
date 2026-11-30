@@ -1,0 +1,5 @@
+Picklistentry jet_black_cbm__c (
+   value('Jet Black CBM'),
+   order(166),
+   active(true)
+);

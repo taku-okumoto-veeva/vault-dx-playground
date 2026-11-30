@@ -1,0 +1,5 @@
+Picklistentry gemini_api__c (
+   value('Gemini API'),
+   order(8),
+   active(true)
+);

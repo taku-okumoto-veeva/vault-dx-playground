@@ -1,0 +1,5 @@
+Picklistentry magenta_amanr__c (
+   value('Magenta AMANR'),
+   order(194),
+   active(false)
+);

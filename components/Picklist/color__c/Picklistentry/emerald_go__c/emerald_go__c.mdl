@@ -1,0 +1,5 @@
+Picklistentry emerald_go__c (
+   value('Emerald - GO'),
+   order(108),
+   active(true)
+);

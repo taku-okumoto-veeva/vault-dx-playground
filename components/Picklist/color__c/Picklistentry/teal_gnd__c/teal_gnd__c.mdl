@@ -1,0 +1,5 @@
+Picklistentry teal_gnd__c (
+   value('Teal GND'),
+   order(406),
+   active(false)
+);

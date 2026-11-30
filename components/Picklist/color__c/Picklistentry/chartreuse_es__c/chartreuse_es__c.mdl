@@ -1,0 +1,5 @@
+Picklistentry chartreuse_es__c (
+   value('Chartreuse ES'),
+   order(73),
+   active(false)
+);

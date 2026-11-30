@@ -1,0 +1,5 @@
+Picklistentry dragon_green_ku__c (
+   value('Dragon Green KU'),
+   order(105),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry navy_ma__c (
+   value('Navy MA'),
+   order(233),
+   active(false)
+);

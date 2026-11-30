@@ -1,0 +1,5 @@
+Picklistentry red_cg__c (
+   value('Red CG'),
+   order(498),
+   active(false)
+);

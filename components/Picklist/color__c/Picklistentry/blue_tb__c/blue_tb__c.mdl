@@ -1,0 +1,5 @@
+Picklistentry blue_tb__c (
+   value('Blue TB'),
+   order(44),
+   active(false)
+);

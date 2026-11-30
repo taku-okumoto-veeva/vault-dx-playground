@@ -1,0 +1,5 @@
+Picklistentry cranberry_red_tb__c (
+   value('Cranberry Red TB'),
+   order(545),
+   active(false)
+);

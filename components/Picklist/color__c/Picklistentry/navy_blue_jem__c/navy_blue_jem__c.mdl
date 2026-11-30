@@ -1,0 +1,5 @@
+Picklistentry navy_blue_jem__c (
+   value('Navy blue JEM'),
+   order(232),
+   active(false)
+);

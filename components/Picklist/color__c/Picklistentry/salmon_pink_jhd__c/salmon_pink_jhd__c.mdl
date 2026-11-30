@@ -1,0 +1,5 @@
+Picklistentry salmon_pink_jhd__c (
+   value('Salmon Pink JHD'),
+   order(348),
+   active(false)
+);

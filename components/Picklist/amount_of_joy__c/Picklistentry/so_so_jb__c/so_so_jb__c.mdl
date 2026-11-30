@@ -1,0 +1,5 @@
+Picklistentry so_so_jb__c (
+   value('So So JB'),
+   order(16),
+   active(false)
+);

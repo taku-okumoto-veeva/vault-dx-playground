@@ -1,0 +1,5 @@
+Picklistentry dark_blue_jw__c (
+   value('Dark Blue JW'),
+   order(99),
+   active(false)
+);

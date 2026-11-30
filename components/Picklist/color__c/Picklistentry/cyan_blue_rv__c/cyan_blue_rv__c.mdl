@@ -1,0 +1,5 @@
+Picklistentry cyan_blue_rv__c (
+   value('Cyan Blue RV'),
+   order(90),
+   active(false)
+);

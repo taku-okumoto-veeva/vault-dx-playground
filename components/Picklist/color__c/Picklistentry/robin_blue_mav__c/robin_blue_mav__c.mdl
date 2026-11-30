@@ -1,0 +1,5 @@
+Picklistentry robin_blue_mav__c (
+   value('Robin Blue MAV'),
+   order(336),
+   active(false)
+);

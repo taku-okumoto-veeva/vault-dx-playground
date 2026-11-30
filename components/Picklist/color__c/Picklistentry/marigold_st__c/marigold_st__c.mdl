@@ -1,0 +1,5 @@
+Picklistentry marigold_st__c (
+   value('Marigold S.T.'),
+   order(205),
+   active(false)
+);

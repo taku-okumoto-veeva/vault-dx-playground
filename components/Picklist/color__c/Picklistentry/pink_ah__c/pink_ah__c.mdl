@@ -1,0 +1,5 @@
+Picklistentry pink_ah__c (
+   value('Pink AH'),
+   order(265),
+   active(false)
+);

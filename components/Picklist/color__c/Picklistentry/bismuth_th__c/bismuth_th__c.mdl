@@ -1,0 +1,5 @@
+Picklistentry bismuth_th__c (
+   value('Bismuth TH'),
+   order(21),
+   active(false)
+);

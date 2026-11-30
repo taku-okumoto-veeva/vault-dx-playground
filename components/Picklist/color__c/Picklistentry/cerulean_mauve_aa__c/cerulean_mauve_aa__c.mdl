@@ -1,0 +1,5 @@
+Picklistentry cerulean_mauve_aa__c (
+   value('Cerulean Mauve AA'),
+   order(70),
+   active(false)
+);

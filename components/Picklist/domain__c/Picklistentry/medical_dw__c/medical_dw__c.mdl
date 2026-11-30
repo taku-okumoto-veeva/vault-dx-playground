@@ -1,0 +1,5 @@
+Picklistentry medical_dw__c (
+   value('Medical DW'),
+   order(6),
+   active(false)
+);

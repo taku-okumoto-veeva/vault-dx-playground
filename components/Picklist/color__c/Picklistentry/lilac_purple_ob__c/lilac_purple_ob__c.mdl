@@ -1,0 +1,5 @@
+Picklistentry lilac_purple_ob__c (
+   value('Lilac Purple OB'),
+   order(184),
+   active(false)
+);

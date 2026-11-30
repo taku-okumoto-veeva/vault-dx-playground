@@ -1,0 +1,5 @@
+Picklistentry shrimp_pink_bb__c (
+   value('Shrimp Pink BB'),
+   order(360),
+   active(false)
+);

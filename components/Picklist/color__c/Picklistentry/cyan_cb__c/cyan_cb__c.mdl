@@ -1,0 +1,5 @@
+Picklistentry cyan_cb__c (
+   value('Cyan CB'),
+   order(91),
+   active(false)
+);

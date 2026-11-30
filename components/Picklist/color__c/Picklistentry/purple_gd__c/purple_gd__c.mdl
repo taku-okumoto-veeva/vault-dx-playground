@@ -1,0 +1,5 @@
+Picklistentry purple_gd__c (
+   value('Purple GD'),
+   order(298),
+   active(false)
+);

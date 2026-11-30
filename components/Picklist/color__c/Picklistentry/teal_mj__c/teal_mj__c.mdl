@@ -1,0 +1,5 @@
+Picklistentry teal_mj__c (
+   value('Teal MJ'),
+   order(422),
+   active(false)
+);

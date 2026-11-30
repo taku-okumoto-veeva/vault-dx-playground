@@ -1,0 +1,5 @@
+Picklistentry joyless__c (
+   value('Joyless'),
+   order(0),
+   active(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry purple_ap__c (
+   value('Purple AP'),
+   order(293),
+   active(false)
+);

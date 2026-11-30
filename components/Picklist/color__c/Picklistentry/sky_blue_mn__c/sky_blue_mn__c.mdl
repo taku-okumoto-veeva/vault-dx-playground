@@ -1,0 +1,5 @@
+Picklistentry sky_blue_mn__c (
+   value('Sky Blue MN'),
+   order(370),
+   active(false)
+);

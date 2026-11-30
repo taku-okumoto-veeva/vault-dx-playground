@@ -1,0 +1,5 @@
+Picklistentry brilliant_blue_mw__c (
+   value('Brilliant Blue MW'),
+   order(51),
+   active(false)
+);

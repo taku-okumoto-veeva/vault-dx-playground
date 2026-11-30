@@ -1,0 +1,5 @@
+Picklistentry pomaranczowy_zk__c (
+   value('Pomaranczowy ZK'),
+   order(482),
+   active(false)
+);

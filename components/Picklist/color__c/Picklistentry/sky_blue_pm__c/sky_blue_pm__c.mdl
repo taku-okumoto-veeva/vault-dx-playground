@@ -1,0 +1,5 @@
+Picklistentry sky_blue_pm__c (
+   value('Sky Blue PM'),
+   order(369),
+   active(false)
+);

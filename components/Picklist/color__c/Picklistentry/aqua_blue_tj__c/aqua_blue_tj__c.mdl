@@ -1,0 +1,5 @@
+Picklistentry aqua_blue_tj__c (
+   value('Aqua Blue TJ'),
+   order(7),
+   active(false)
+);

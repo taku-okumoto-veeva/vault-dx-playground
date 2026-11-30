@@ -1,0 +1,5 @@
+Picklistentry puce_ak__c (
+   value('Puce AK'),
+   order(290),
+   active(false)
+);

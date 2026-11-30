@@ -1,0 +1,5 @@
+Picklistentry blue_jm__c (
+   value('Blue JM'),
+   order(35),
+   active(false)
+);

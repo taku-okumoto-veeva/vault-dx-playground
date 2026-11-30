@@ -1,0 +1,5 @@
+Picklistentry chartreuse_tarj__c (
+   value('Chartreuse TARJ'),
+   order(75),
+   active(false)
+);

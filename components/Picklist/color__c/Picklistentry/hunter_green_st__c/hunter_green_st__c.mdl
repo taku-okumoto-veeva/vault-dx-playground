@@ -1,0 +1,5 @@
+Picklistentry hunter_green_st__c (
+   value('Hunter Green ST'),
+   order(157),
+   active(false)
+);

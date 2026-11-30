@@ -1,0 +1,5 @@
+Picklistentry mikado_rm__c (
+   value('Mikado RM'),
+   order(511),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry amaranth_sz__c (
+   value('Amaranth SZ'),
+   order(2),
+   active(false)
+);

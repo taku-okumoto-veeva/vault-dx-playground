@@ -1,0 +1,15 @@
+RECREATE Picklist domain__c (
+   label('Domain'),
+   active(true),
+   Picklistentry(@Picklistentry/clinical__c.mdl),
+   Picklistentry(@Picklistentry/commercial__c.mdl),
+   Picklistentry(@Picklistentry/crm__c.mdl),
+   Picklistentry(@Picklistentry/quality__c.mdl),
+   Picklistentry(@Picklistentry/regulatory__c.mdl),
+   Picklistentry(@Picklistentry/safety__c.mdl),
+   Picklistentry(@Picklistentry/medical_dw__c.mdl),
+   Picklistentry(@Picklistentry/qms_ss__c.mdl),
+   Picklistentry(@Picklistentry/turquoise_lw__c.mdl),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

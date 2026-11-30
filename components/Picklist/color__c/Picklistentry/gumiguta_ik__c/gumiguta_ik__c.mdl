@@ -1,0 +1,5 @@
+Picklistentry gumiguta_ik__c (
+   value('Gumiguta IK'),
+   order(152),
+   active(false)
+);

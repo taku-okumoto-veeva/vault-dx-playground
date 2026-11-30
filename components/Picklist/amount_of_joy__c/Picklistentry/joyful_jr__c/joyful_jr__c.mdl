@@ -1,0 +1,5 @@
+Picklistentry joyful_jr__c (
+   value('Joyful JR'),
+   order(18),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry vermillion_jjl__c (
+   value('Vermillion JJL'),
+   order(462),
+   active(true)
+);

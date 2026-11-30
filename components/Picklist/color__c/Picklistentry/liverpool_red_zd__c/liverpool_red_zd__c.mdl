@@ -1,0 +1,5 @@
+Picklistentry liverpool_red_zd__c (
+   value('Liverpool Red ZD'),
+   order(191),
+   active(false)
+);

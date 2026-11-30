@@ -1,0 +1,5 @@
+Picklistentry rainbow_np__c (
+   value('Rainbow NP'),
+   order(313),
+   active(false)
+);

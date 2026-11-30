@@ -1,0 +1,5 @@
+Picklistentry red_velvet_jg__c (
+   value('Red Velvet JG'),
+   order(331),
+   active(false)
+);

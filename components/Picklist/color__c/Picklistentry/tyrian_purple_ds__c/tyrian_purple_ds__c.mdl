@@ -1,0 +1,5 @@
+Picklistentry tyrian_purple_ds__c (
+   value('Tyrian Purple DS'),
+   order(456),
+   active(false)
+);

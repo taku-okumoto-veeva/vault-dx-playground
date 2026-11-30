@@ -1,0 +1,5 @@
+Picklistentry green_dd__c (
+   value('Green DD'),
+   order(137),
+   active(false)
+);

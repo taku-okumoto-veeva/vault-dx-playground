@@ -1,0 +1,5 @@
+Picklistentry having_fun_gm__c (
+   value('Having Fun GM'),
+   order(8),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry ochre_violet_aa__c (
+   value('Ochre Violet AA'),
+   order(240),
+   active(false)
+);

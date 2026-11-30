@@ -1,0 +1,5 @@
+Picklistentry turquoise_elg__c (
+   value('Turquoise ELG'),
+   order(446),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry tangerine_as__c (
+   value('Tangerine AS'),
+   order(380),
+   active(false)
+);

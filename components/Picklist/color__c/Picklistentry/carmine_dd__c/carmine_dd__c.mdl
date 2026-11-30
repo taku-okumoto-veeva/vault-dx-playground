@@ -1,0 +1,5 @@
+Picklistentry carmine_dd__c (
+   value('Carmine DD'),
+   order(66),
+   active(false)
+);

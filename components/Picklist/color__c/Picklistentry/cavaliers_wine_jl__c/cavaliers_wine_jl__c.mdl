@@ -1,0 +1,5 @@
+Picklistentry cavaliers_wine_jl__c (
+   value('Cavaliers Wine JL'),
+   order(489),
+   active(false)
+);

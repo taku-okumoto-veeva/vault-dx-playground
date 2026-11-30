@@ -1,0 +1,5 @@
+Picklistentry aubergine_es__c (
+   value('Aubergine ES'),
+   order(12),
+   active(false)
+);

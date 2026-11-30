@@ -1,0 +1,5 @@
+Picklistentry purplemonkeydishwasher_pd__c (
+   value('Purplemonkeydishwasher PD'),
+   order(312),
+   active(false)
+);

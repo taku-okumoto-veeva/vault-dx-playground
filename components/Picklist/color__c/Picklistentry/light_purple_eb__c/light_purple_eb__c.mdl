@@ -1,0 +1,5 @@
+Picklistentry light_purple_eb__c (
+   value('Light Purple EB'),
+   order(180),
+   active(false)
+);

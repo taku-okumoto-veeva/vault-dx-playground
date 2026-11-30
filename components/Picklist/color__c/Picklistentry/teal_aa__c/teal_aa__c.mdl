@@ -1,0 +1,5 @@
+Picklistentry teal_aa__c (
+   value('Teal AA'),
+   order(524),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry royal_blue_dheeraj__c (
+   value('Royal Blue Dheeraj'),
+   order(338),
+   active(false)
+);

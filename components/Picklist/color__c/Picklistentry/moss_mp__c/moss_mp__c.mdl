@@ -1,0 +1,5 @@
+Picklistentry moss_mp__c (
+   value('Moss MP'),
+   order(223),
+   active(false)
+);

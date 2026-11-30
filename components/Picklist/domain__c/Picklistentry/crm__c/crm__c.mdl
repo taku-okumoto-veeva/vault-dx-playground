@@ -1,0 +1,5 @@
+Picklistentry crm__c (
+   value('CRM'),
+   order(2),
+   active(true)
+);

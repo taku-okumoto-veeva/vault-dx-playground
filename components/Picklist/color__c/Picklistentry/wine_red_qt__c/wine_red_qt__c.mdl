@@ -1,0 +1,5 @@
+Picklistentry wine_red_qt__c (
+   value('Wine Red QT'),
+   order(479),
+   active(false)
+);

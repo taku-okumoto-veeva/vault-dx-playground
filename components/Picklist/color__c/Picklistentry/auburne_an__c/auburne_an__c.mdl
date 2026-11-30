@@ -1,0 +1,5 @@
+Picklistentry auburne_an__c (
+   value('Auburne AN'),
+   order(13),
+   active(true)
+);

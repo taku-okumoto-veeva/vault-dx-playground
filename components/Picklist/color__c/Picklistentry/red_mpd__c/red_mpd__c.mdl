@@ -1,0 +1,5 @@
+Picklistentry red_mpd__c (
+   value('Red MPD'),
+   order(542),
+   active(false)
+);

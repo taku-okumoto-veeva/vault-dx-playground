@@ -1,0 +1,5 @@
+Picklistentry red_nm__c (
+   value('Red NM'),
+   order(323),
+   active(false)
+);

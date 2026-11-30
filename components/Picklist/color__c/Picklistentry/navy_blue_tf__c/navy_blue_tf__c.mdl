@@ -1,0 +1,5 @@
+Picklistentry navy_blue_tf__c (
+   value('Navy Blue TF'),
+   order(487),
+   active(false)
+);

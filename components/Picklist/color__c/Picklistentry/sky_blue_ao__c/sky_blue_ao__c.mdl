@@ -1,0 +1,5 @@
+Picklistentry sky_blue_ao__c (
+   value('Sky Blue AO'),
+   order(516),
+   active(false)
+);

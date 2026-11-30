@@ -1,0 +1,5 @@
+Picklistentry tangerine_cd__c (
+   value('Tangerine CD'),
+   order(382),
+   active(false)
+);

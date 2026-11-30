@@ -1,0 +1,5 @@
+Picklistentry sapphire_jws__c (
+   value('Sapphire JWS'),
+   order(351),
+   active(false)
+);

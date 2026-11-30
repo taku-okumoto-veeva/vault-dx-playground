@@ -1,0 +1,5 @@
+Picklistentry pink_cbo__c (
+   value('Pink CBO'),
+   order(499),
+   active(false)
+);

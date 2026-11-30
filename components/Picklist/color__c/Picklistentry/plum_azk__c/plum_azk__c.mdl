@@ -1,0 +1,5 @@
+Picklistentry plum_azk__c (
+   value('Plum AZK'),
+   order(287),
+   active(false)
+);

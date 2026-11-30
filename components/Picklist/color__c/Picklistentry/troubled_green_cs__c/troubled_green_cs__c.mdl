@@ -1,0 +1,5 @@
+Picklistentry troubled_green_cs__c (
+   value('Troubled Green CS'),
+   order(444),
+   active(false)
+);

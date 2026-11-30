@@ -1,0 +1,5 @@
+Picklistentry amethyst_gs__c (
+   value('Amethyst GS'),
+   order(4),
+   active(false)
+);

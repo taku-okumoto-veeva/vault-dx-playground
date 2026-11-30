@@ -1,0 +1,5 @@
+Picklistentry apple_green_re__c (
+   value('Apple Green RE'),
+   order(5),
+   active(false)
+);

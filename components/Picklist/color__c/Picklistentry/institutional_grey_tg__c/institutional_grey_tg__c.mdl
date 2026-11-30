@@ -1,0 +1,5 @@
+Picklistentry institutional_grey_tg__c (
+   value('Institutional Grey TG'),
+   order(161),
+   active(false)
+);

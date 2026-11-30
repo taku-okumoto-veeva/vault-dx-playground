@@ -1,0 +1,5 @@
+Picklistentry zz_bean__c (
+   value('bean'),
+   order(3),
+   active(true)
+);

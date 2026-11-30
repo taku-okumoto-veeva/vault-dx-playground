@@ -1,0 +1,5 @@
+Picklistentry interlagos_blue_gb__c (
+   value('Interlagos Blue GB'),
+   order(162),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry magento__c (
+   value('Magento'),
+   order(202),
+   active(false)
+);

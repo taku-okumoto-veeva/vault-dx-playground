@@ -1,0 +1,5 @@
+Picklistentry bright_orange_wj__c (
+   value('Bright Orange WJ'),
+   order(49),
+   active(false)
+);

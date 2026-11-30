@@ -1,0 +1,5 @@
+Picklistentry petrol_eo__c (
+   value('Petrol EO'),
+   order(258),
+   active(false)
+);

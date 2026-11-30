@@ -1,0 +1,5 @@
+Picklistentry blue_sv__c (
+   value('Blue SV'),
+   order(43),
+   active(false)
+);

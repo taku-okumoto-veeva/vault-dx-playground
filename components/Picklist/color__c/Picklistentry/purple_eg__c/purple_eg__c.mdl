@@ -1,0 +1,5 @@
+Picklistentry purple_eg__c (
+   value('Purple EG'),
+   order(295),
+   active(true)
+);

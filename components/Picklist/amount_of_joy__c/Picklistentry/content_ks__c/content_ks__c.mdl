@@ -1,0 +1,5 @@
+Picklistentry content_ks__c (
+   value('Content KS'),
+   order(19),
+   active(false)
+);

@@ -1,0 +1,6 @@
+Index name_v__sys (
+   description(),
+   fields('name__v',
+         'ai_notebook__sys'),
+   label('Name')
+);

@@ -1,0 +1,5 @@
+Picklistentry purple_bc__c (
+   value('Purple BC'),
+   order(527),
+   active(false)
+);

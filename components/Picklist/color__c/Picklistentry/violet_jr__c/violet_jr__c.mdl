@@ -1,0 +1,5 @@
+Picklistentry violet_jr__c (
+   value('Violet JR'),
+   order(466),
+   active(false)
+);

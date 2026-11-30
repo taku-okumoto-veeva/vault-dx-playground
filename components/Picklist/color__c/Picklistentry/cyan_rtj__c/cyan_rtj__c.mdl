@@ -1,0 +1,5 @@
+Picklistentry cyan_rtj__c (
+   value('Cyan RTJ'),
+   order(95),
+   active(false)
+);

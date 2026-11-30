@@ -1,0 +1,5 @@
+Picklistentry fuschia_agp__c (
+   value('Fuschia AGP'),
+   order(123),
+   active(false)
+);

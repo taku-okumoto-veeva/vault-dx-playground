@@ -1,0 +1,5 @@
+Picklistentry quality__c (
+   value('Quality'),
+   order(3),
+   active(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry purple_fm__c (
+   value('Purple FM'),
+   order(297),
+   active(false)
+);

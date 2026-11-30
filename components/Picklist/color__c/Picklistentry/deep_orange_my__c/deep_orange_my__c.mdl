@@ -1,0 +1,5 @@
+Picklistentry deep_orange_my__c (
+   value('Deep Orange MY'),
+   order(104),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry rose_red_jr__c (
+   value('Rose Red JR'),
+   order(337),
+   active(false)
+);

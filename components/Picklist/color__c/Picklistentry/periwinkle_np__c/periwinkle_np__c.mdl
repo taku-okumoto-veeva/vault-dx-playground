@@ -1,0 +1,5 @@
+Picklistentry periwinkle_np__c (
+   value('Periwinkle NP'),
+   order(256),
+   active(false)
+);

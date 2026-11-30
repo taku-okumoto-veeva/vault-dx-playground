@@ -1,0 +1,5 @@
+Picklistentry dark_cyan_sba__c (
+   value('Dark Cyan SBA'),
+   order(100),
+   active(false)
+);

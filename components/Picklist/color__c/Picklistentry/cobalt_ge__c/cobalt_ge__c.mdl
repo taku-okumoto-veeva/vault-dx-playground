@@ -1,0 +1,5 @@
+Picklistentry cobalt_ge__c (
+   value('Cobalt GE'),
+   order(79),
+   active(false)
+);

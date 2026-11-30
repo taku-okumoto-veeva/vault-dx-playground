@@ -1,0 +1,5 @@
+Picklistentry brown_sk__c (
+   value('Brown SK'),
+   order(54),
+   active(true)
+);

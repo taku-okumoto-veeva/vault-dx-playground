@@ -1,0 +1,5 @@
+Picklistentry sea_blue_pj__c (
+   value('Sea Blue PJ'),
+   order(530),
+   active(false)
+);

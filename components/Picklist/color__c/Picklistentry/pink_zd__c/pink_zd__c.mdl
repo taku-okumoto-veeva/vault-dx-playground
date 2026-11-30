@@ -1,0 +1,5 @@
+Picklistentry pink_zd__c (
+   value('Pink ZD'),
+   order(505),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry baby_blue_sb__c (
+   value('Baby Blue SB'),
+   order(17),
+   active(false)
+);

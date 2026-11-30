@@ -1,0 +1,5 @@
+Picklistentry taupe_mh__c (
+   value('Taupe MH'),
+   order(383),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry tranquil_retreat_my__c (
+   value('Tranquil Retreat MY'),
+   order(441),
+   active(false)
+);

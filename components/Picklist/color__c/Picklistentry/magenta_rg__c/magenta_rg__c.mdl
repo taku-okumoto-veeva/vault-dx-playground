@@ -1,0 +1,5 @@
+Picklistentry magenta_rg__c (
+   value('Magenta RG'),
+   order(543),
+   active(false)
+);

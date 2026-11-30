@@ -1,0 +1,5 @@
+Picklistentry averland_sunset_cmd__c (
+   value('Averland Sunset CMD'),
+   order(14),
+   active(false)
+);

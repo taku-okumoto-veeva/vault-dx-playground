@@ -1,0 +1,5 @@
+Picklistentry blueblack_wkk__c (
+   value('Blueblack WKK'),
+   order(47),
+   active(false)
+);

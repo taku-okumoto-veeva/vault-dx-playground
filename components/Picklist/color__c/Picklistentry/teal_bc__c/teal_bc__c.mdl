@@ -1,0 +1,5 @@
+Picklistentry teal_bc__c (
+   value('Teal BC'),
+   order(393),
+   active(false)
+);

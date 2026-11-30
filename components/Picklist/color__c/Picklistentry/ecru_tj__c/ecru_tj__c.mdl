@@ -1,0 +1,5 @@
+Picklistentry ecru_tj__c (
+   value('Ecru TJ'),
+   order(509),
+   active(false)
+);

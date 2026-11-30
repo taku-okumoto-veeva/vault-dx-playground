@@ -1,0 +1,5 @@
+Picklistentry zz_test_two__c (
+   value('Test Two'),
+   order(1),
+   active(true)
+);

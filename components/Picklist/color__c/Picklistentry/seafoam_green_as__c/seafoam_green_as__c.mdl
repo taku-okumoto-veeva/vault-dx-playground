@@ -1,0 +1,5 @@
+Picklistentry seafoam_green_as__c (
+   value('Seafoam Green AS'),
+   order(352),
+   active(false)
+);

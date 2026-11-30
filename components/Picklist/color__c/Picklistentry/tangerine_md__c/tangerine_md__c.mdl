@@ -1,0 +1,5 @@
+Picklistentry tangerine_md__c (
+   value('Tangerine MD'),
+   order(385),
+   active(false)
+);

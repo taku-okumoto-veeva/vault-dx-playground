@@ -1,0 +1,5 @@
+Picklistentry blue_jqy__c (
+   value('Blue JQY'),
+   order(36),
+   active(false)
+);

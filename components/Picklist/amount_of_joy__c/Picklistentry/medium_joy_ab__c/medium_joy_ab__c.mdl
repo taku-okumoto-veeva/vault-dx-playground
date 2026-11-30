@@ -1,0 +1,5 @@
+Picklistentry medium_joy_ab__c (
+   value('Medium Joy AB'),
+   order(11),
+   active(false)
+);

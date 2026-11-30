@@ -1,0 +1,5 @@
+Picklistentry test_helo_hb__c (
+   value('Test Helo'),
+   order(9),
+   active(false)
+);

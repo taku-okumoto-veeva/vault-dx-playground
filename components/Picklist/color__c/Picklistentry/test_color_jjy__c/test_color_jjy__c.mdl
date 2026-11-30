@@ -1,0 +1,5 @@
+Picklistentry test_color_jjy__c (
+   value('Test Color JJY'),
+   order(438),
+   active(false)
+);

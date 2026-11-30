@@ -1,0 +1,5 @@
+Picklistentry glowing_red_mt__c (
+   value('Glowing Red MT'),
+   order(128),
+   active(false)
+);

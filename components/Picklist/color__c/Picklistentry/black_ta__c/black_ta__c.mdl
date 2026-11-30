@@ -1,0 +1,5 @@
+Picklistentry black_ta__c (
+   value('Black TA'),
+   order(26),
+   active(false)
+);

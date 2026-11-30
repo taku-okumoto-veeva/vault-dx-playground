@@ -1,0 +1,5 @@
+Picklistentry goldenrod_mg__c (
+   value('Goldenrod MG'),
+   order(131),
+   active(false)
+);

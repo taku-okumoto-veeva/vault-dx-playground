@@ -1,0 +1,5 @@
+Picklistentry opal_fm__c (
+   value('Opal FM'),
+   order(246),
+   active(false)
+);

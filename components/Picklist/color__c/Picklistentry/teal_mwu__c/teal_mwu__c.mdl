@@ -1,0 +1,5 @@
+Picklistentry teal_mwu__c (
+   value('Teal MWU'),
+   order(425),
+   active(true)
+);

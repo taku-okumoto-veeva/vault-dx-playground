@@ -1,0 +1,5 @@
+Picklistentry invisible_color_af__c (
+   value('Invisible Color AF'),
+   order(163),
+   active(false)
+);

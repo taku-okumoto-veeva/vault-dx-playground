@@ -1,0 +1,5 @@
+Picklistentry blue_steel_nvg__c (
+   value('Blue Steel NVG'),
+   order(512),
+   active(false)
+);

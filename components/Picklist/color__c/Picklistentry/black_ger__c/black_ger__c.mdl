@@ -1,0 +1,5 @@
+Picklistentry black_ger__c (
+   value('Black GER'),
+   order(23),
+   active(false)
+);

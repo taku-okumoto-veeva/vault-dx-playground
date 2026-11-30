@@ -1,0 +1,5 @@
+Picklistentry whiteblue_argentina_punit__c (
+   value('White-Blue Argentina Punit'),
+   order(474),
+   active(false)
+);

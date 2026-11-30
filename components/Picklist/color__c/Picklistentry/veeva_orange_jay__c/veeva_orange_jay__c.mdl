@@ -1,0 +1,5 @@
+Picklistentry veeva_orange_jay__c (
+   value('Veeva Orange JAY'),
+   order(459),
+   active(false)
+);

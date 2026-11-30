@@ -1,0 +1,5 @@
+Picklistentry gold_jz__c (
+   value('Gold JZ'),
+   order(129),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry taupe_tjs__c (
+   value('Taupe TJS'),
+   order(389),
+   active(false)
+);

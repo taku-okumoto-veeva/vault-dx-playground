@@ -1,0 +1,5 @@
+Picklistentry macaroni_and_cheese_mk__c (
+   value('Macaroni and Cheese MK'),
+   order(192),
+   active(false)
+);

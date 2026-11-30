@@ -1,0 +1,5 @@
+Picklistentry wenge_svg__c (
+   value('Wenge SVG'),
+   order(471),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry silver_rj__c (
+   value('Silver RJ'),
+   order(358),
+   active(false)
+);

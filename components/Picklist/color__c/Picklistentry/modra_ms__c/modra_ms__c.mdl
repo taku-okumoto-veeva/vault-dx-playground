@@ -1,0 +1,5 @@
+Picklistentry modra_ms__c (
+   value('Modra MS'),
+   order(221),
+   active(false)
+);

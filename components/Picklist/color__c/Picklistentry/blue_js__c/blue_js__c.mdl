@@ -1,0 +1,5 @@
+Picklistentry blue_js__c (
+   value('Blue JS'),
+   order(37),
+   active(false)
+);

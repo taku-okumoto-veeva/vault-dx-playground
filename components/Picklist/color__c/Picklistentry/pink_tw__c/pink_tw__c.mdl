@@ -1,0 +1,5 @@
+Picklistentry pink_tw__c (
+   value('Pink TW'),
+   order(282),
+   active(false)
+);

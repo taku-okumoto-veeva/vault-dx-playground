@@ -1,0 +1,5 @@
+Picklistentry pantone_red_ad__c (
+   value('Pantone Red AD'),
+   order(252),
+   active(false)
+);

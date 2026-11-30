@@ -1,0 +1,5 @@
+Picklistentry beige_sc__c (
+   value('Beige SC'),
+   order(535),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry controlled_pure_chaos_ami__c (
+   value('Controlled & Pure Chaos AMI'),
+   order(7),
+   active(false)
+);

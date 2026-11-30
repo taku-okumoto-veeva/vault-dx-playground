@@ -1,0 +1,5 @@
+Picklistentry rose_quartz_ld__c (
+   value('Rose Quartz - LD'),
+   order(335),
+   active(false)
+);

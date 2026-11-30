@@ -1,0 +1,5 @@
+Picklistentry rubine_ar__c (
+   value('Rubine AR'),
+   order(342),
+   active(false)
+);

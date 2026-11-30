@@ -1,0 +1,5 @@
+Picklistentry cyclone_cardinal_and_gold_jsr__c (
+   value('Cyclone Cardinal and Gold JSR'),
+   order(96),
+   active(false)
+);

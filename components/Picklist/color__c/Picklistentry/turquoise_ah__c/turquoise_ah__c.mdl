@@ -1,0 +1,5 @@
+Picklistentry turquoise_ah__c (
+   value('Turquoise AH'),
+   order(517),
+   active(false)
+);

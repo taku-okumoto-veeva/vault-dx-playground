@@ -1,0 +1,5 @@
+Picklistentry olive_zs__c (
+   value('Olive ZS'),
+   order(245),
+   active(false)
+);

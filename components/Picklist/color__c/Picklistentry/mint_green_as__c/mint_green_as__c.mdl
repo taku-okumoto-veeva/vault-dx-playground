@@ -1,0 +1,5 @@
+Picklistentry mint_green_as__c (
+   value('Mint Green AS'),
+   order(483),
+   active(false)
+);

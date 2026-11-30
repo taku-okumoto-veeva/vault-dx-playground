@@ -1,0 +1,5 @@
+Picklistentry forest_green_zh__c (
+   value('Forest Green ZH'),
+   order(121),
+   active(false)
+);

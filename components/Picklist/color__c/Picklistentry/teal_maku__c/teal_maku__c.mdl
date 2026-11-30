@@ -1,0 +1,5 @@
+Picklistentry teal_maku__c (
+   value('Teal MaKu'),
+   order(419),
+   active(false)
+);

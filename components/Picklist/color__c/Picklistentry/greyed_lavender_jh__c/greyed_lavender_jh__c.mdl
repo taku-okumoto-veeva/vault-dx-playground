@@ -1,0 +1,5 @@
+Picklistentry greyed_lavender_jh__c (
+   value('Greyed Lavender JH'),
+   order(151),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry dark_yellow_hs__c (
+   value('Dark Yellow HS'),
+   order(103),
+   active(false)
+);

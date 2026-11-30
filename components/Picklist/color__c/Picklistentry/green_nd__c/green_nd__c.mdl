@@ -1,0 +1,5 @@
+Picklistentry green_nd__c (
+   value('Green ND'),
+   order(143),
+   active(false)
+);

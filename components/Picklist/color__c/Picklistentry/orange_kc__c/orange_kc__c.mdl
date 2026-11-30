@@ -1,0 +1,5 @@
+Picklistentry orange_kc__c (
+   value('Orange KC'),
+   order(250),
+   active(false)
+);

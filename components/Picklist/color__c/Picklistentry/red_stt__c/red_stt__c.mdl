@@ -1,0 +1,5 @@
+Picklistentry red_stt__c (
+   value('Red STT'),
+   order(326),
+   active(false)
+);

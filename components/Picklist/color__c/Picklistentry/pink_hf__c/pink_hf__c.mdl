@@ -1,0 +1,5 @@
+Picklistentry pink_hf__c (
+   value('Pink HF'),
+   order(272),
+   active(false)
+);

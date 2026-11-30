@@ -1,0 +1,5 @@
+Picklistentry emerald_lh__c (
+   value('Emerald - LH'),
+   order(109),
+   active(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry lilac_ws__c (
+   value('Lilac WS'),
+   order(187),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry sweet_dreams_847_mu__c (
+   value('Sweet Dreams 847 MU'),
+   order(379),
+   active(false)
+);

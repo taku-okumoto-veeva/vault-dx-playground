@@ -1,0 +1,5 @@
+Picklistentry groot_sm__c (
+   value('Groot SM'),
+   order(547),
+   active(false)
+);

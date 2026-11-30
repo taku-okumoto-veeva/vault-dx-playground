@@ -1,0 +1,5 @@
+Picklistentry melon_ch__c (
+   value('Melon CH'),
+   order(215),
+   active(false)
+);

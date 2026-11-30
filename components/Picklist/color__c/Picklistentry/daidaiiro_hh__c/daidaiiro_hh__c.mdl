@@ -1,0 +1,5 @@
+Picklistentry daidaiiro_hh__c (
+   value('Daidaiiro HH'),
+   order(97),
+   active(false)
+);

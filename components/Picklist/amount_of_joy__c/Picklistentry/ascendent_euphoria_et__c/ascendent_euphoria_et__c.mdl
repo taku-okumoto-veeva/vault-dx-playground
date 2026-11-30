@@ -1,0 +1,5 @@
+Picklistentry ascendent_euphoria_et__c (
+   value('Ascendent Euphoria ET'),
+   order(20),
+   active(false)
+);

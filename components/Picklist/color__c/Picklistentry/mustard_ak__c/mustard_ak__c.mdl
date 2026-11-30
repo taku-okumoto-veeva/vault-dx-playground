@@ -1,0 +1,5 @@
+Picklistentry mustard_ak__c (
+   value('Mustard AK'),
+   order(227),
+   active(false)
+);

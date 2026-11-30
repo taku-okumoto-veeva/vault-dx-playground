@@ -1,0 +1,5 @@
+Picklistentry navy_blue_cef__c (
+   value('Navy Blue CEF'),
+   order(500),
+   active(false)
+);

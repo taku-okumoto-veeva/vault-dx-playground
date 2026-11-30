@@ -1,0 +1,5 @@
+Picklistentry sky_blue_cj__c (
+   value('Sky Blue CJ'),
+   order(362),
+   active(false)
+);

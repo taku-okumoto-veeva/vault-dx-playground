@@ -1,0 +1,6 @@
+Index document__sys (
+   description(),
+   fields('document__sys',
+         'ai_notebook__sys'),
+   label('Document')
+);

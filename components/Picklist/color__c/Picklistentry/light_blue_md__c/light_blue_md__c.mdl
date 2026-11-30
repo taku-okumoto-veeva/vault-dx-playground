@@ -1,0 +1,5 @@
+Picklistentry light_blue_md__c (
+   value('Light Blue MD'),
+   order(177),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry vibrant_vern_orange_js__c (
+   value('Vibrant Vern Orange JS'),
+   order(467),
+   active(false)
+);

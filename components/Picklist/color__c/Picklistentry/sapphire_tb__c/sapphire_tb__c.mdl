@@ -1,0 +1,5 @@
+Picklistentry sapphire_tb__c (
+   value('Sapphire TB'),
+   order(350),
+   active(false)
+);

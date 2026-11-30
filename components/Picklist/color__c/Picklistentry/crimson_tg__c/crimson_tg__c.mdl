@@ -1,0 +1,5 @@
+Picklistentry crimson_tg__c (
+   value('Crimson TG'),
+   order(88),
+   active(false)
+);

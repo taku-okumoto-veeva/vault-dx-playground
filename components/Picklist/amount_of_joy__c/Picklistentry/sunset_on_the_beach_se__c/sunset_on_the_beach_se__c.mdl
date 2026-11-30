@@ -1,0 +1,5 @@
+Picklistentry sunset_on_the_beach_se__c (
+   value('Sunset on the Beach SE'),
+   order(21),
+   active(false)
+);

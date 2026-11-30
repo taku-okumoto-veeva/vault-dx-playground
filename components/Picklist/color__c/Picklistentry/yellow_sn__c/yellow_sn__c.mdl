@@ -1,0 +1,5 @@
+Picklistentry yellow_sn__c (
+   value('Yellow SN'),
+   order(478),
+   active(false)
+);

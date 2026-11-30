@@ -1,0 +1,5 @@
+Picklistentry test_ls__c (
+   value('Test LS'),
+   order(440),
+   active(false)
+);

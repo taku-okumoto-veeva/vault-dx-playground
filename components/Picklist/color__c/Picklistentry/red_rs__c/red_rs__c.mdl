@@ -1,0 +1,5 @@
+Picklistentry red_rs__c (
+   value('Red RS'),
+   order(330),
+   active(false)
+);

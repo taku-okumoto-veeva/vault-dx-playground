@@ -1,0 +1,5 @@
+Picklistentry turquoise_cs__c (
+   value('Turquoise CS'),
+   order(445),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry sky_blue_ht__c (
+   value('Sky Blue HT'),
+   order(365),
+   active(false)
+);

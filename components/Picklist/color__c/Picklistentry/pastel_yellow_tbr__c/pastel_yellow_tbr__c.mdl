@@ -1,0 +1,5 @@
+Picklistentry pastel_yellow_tbr__c (
+   value('Pastel Yellow TBR'),
+   order(253),
+   active(false)
+);

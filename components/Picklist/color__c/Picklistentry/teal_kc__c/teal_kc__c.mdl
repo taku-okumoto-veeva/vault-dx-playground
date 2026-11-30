@@ -1,0 +1,5 @@
+Picklistentry teal_kc__c (
+   value('Teal KC'),
+   order(411),
+   active(false)
+);

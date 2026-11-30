@@ -1,0 +1,5 @@
+Picklistentry teal_rc__c (
+   value('Teal RC'),
+   order(435),
+   active(false)
+);

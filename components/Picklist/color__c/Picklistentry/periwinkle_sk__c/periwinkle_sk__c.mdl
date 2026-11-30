@@ -1,0 +1,5 @@
+Picklistentry periwinkle_sk__c (
+   value('Periwinkle SK'),
+   order(257),
+   active(false)
+);

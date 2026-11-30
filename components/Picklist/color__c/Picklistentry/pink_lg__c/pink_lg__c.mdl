@@ -1,0 +1,5 @@
+Picklistentry pink_lg__c (
+   value('Pink LG'),
+   order(280),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry sky_blue_ai__c (
+   value('Sky Blue AI'),
+   order(361),
+   active(false)
+);

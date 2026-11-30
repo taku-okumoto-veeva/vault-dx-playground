@@ -1,0 +1,5 @@
+Picklistentry aqua_lf__c (
+   value('Aqua LF'),
+   order(9),
+   active(false)
+);

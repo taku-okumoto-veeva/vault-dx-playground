@@ -1,0 +1,5 @@
+Picklistentry cerulean_hc__c (
+   value('Cerulean HC'),
+   order(69),
+   active(false)
+);

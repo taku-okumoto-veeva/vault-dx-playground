@@ -1,0 +1,5 @@
+Picklistentry neon_jh__c (
+   value('Neon JH'),
+   order(506),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry burnt_orange_bm__c (
+   value('Burnt Orange BM'),
+   order(62),
+   active(false)
+);

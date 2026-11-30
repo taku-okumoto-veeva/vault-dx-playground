@@ -1,0 +1,5 @@
+Picklistentry extremely_pure_bliss_lh__c (
+   value('Extremely Pure Bliss LH'),
+   order(24),
+   active(false)
+);

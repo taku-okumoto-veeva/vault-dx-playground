@@ -1,0 +1,5 @@
+Picklistentry white_fta__c (
+   value('White FTA'),
+   order(472),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry fire_engine_red_ms__c (
+   value('Fire Engine Red MS'),
+   order(114),
+   active(false)
+);

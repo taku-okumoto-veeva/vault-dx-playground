@@ -1,0 +1,5 @@
+Picklistentry sinopia_md__c (
+   value('Sinopia MD'),
+   order(359),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry burnt_orange_fll__c (
+   value('Burnt Orange FLL'),
+   order(63),
+   active(false)
+);

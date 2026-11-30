@@ -1,0 +1,5 @@
+Picklistentry elevated_joy_psp__c (
+   value('Elevated Joy PSP'),
+   order(23),
+   active(false)
+);

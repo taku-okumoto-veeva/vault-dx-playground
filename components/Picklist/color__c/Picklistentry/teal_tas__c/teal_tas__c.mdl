@@ -1,0 +1,5 @@
+Picklistentry teal_tas__c (
+   value('Teal TAS'),
+   order(434),
+   active(false)
+);

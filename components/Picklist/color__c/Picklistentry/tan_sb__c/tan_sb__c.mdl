@@ -1,0 +1,5 @@
+Picklistentry tan_sb__c (
+   value('Tan SB'),
+   order(520),
+   active(false)
+);

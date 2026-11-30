@@ -1,0 +1,5 @@
+Picklistentry peppermint_green_sh__c (
+   value('Peppermint Green SH'),
+   order(255),
+   active(false)
+);

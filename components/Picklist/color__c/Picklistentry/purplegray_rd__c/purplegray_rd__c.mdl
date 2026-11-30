@@ -1,0 +1,5 @@
+Picklistentry purplegray_rd__c (
+   value('Purplegray RD'),
+   order(309),
+   active(false)
+);

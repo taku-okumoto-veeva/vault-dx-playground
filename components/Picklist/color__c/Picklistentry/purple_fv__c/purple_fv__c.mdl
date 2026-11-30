@@ -1,0 +1,5 @@
+Picklistentry purple_fv__c (
+   value('Purple FV'),
+   order(299),
+   active(false)
+);

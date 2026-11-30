@@ -1,0 +1,5 @@
+Picklistentry chartreuse_jh__c (
+   value('Chartreuse JH'),
+   order(10),
+   active(false)
+);

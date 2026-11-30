@@ -1,0 +1,5 @@
+Picklistentry teal_er__c (
+   value('Teal ER'),
+   order(403),
+   active(false)
+);

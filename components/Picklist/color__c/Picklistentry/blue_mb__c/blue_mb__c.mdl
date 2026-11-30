@@ -1,0 +1,5 @@
+Picklistentry blue_mb__c (
+   value('Blue MB'),
+   order(38),
+   active(false)
+);

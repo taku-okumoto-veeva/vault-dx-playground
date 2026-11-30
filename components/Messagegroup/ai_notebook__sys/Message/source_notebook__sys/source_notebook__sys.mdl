@@ -1,0 +1,6 @@
+Message source_notebook__sys (
+   label(),
+   active(true),
+   default_value('Source Notebook'),
+   system_managed(true)
+);

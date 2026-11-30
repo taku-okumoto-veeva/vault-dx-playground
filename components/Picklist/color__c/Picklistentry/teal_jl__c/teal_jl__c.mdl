@@ -1,0 +1,5 @@
+Picklistentry teal_jl__c (
+   value('Teal JL'),
+   order(410),
+   active(false)
+);

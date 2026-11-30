@@ -1,0 +1,5 @@
+Picklistentry blue_nv__c (
+   value('Blue NV'),
+   order(39),
+   active(false)
+);

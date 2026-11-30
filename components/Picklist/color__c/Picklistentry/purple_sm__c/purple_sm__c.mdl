@@ -1,0 +1,5 @@
+Picklistentry purple_sm__c (
+   value('Purple SM'),
+   order(306),
+   active(false)
+);

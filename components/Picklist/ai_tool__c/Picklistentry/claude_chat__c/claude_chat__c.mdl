@@ -1,0 +1,5 @@
+Picklistentry claude_chat__c (
+   value('Claude Chat'),
+   order(3),
+   active(true)
+);

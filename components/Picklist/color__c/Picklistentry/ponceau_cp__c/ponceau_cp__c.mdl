@@ -1,0 +1,5 @@
+Picklistentry ponceau_cp__c (
+   value('Ponceau CP'),
+   order(289),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry magenta_mc__c (
+   value('Magenta MC'),
+   order(199),
+   active(false)
+);

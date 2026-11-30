@@ -1,0 +1,5 @@
+Picklistentry green_wh__c (
+   value('Green WH'),
+   order(148),
+   active(false)
+);

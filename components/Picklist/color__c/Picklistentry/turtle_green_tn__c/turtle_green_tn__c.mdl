@@ -1,0 +1,5 @@
+Picklistentry turtle_green_tn__c (
+   value('Turtle Green TN'),
+   order(460),
+   active(false)
+);

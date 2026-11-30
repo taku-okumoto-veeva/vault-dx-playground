@@ -1,0 +1,5 @@
+Picklistentry taupe_sd__c (
+   value('Taupe SD'),
+   order(384),
+   active(true)
+);

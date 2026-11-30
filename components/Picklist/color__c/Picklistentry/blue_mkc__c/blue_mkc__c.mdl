@@ -1,0 +1,5 @@
+Picklistentry blue_mkc__c (
+   value('Blue MKC'),
+   order(522),
+   active(false)
+);

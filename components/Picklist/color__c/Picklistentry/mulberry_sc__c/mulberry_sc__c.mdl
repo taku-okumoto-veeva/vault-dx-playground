@@ -1,0 +1,5 @@
+Picklistentry mulberry_sc__c (
+   value('Mulberry SC'),
+   order(225),
+   active(false)
+);

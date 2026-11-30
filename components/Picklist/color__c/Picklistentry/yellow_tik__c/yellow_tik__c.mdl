@@ -1,0 +1,5 @@
+Picklistentry yellow_tik__c (
+   value('Yellow TIK'),
+   order(480),
+   active(false)
+);

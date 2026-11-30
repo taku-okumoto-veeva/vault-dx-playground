@@ -1,0 +1,5 @@
+Picklistentry purple_ast__c (
+   value('Purple AST'),
+   order(294),
+   active(false)
+);

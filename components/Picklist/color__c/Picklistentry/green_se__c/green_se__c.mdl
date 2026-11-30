@@ -1,0 +1,5 @@
+Picklistentry green_se__c (
+   value('Green - SE'),
+   order(134),
+   active(true)
+);

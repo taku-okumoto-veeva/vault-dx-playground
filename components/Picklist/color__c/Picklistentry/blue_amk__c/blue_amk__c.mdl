@@ -1,0 +1,5 @@
+Picklistentry blue_amk__c (
+   value('Blue AMK'),
+   order(31),
+   active(true)
+);

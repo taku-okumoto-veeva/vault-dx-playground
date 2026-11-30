@@ -1,0 +1,5 @@
+Picklistentry ivory_white_jc__c (
+   value('Ivory White JC'),
+   order(164),
+   active(false)
+);

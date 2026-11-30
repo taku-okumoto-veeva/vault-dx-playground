@@ -1,0 +1,5 @@
+Picklistentry leaf_green_akk__c (
+   value('Leaf Green AKK'),
+   order(518),
+   active(false)
+);

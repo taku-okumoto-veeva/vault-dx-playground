@@ -1,0 +1,5 @@
+Picklistentry neon_green_lo__c (
+   value('Neon Green LO'),
+   order(234),
+   active(false)
+);

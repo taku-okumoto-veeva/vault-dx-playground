@@ -1,0 +1,5 @@
+Picklistentry pink_cc__c (
+   value('Pink CC'),
+   order(267),
+   active(false)
+);

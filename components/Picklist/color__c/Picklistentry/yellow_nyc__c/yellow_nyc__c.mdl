@@ -1,0 +1,5 @@
+Picklistentry yellow_nyc__c (
+   value('Yellow NYC'),
+   order(492),
+   active(false)
+);

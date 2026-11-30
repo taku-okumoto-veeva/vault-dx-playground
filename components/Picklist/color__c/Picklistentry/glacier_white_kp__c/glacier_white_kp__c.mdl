@@ -1,0 +1,5 @@
+Picklistentry glacier_white_kp__c (
+   value('Glacier White KP'),
+   order(502),
+   active(false)
+);

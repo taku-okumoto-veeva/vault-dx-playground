@@ -1,0 +1,5 @@
+Picklistentry pink_ff6666_aa__c (
+   value('Pink #FF6666 AA'),
+   order(538),
+   active(false)
+);

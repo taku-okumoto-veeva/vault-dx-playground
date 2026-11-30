@@ -1,0 +1,5 @@
+Picklistentry lavender_cmk__c (
+   value('Lavender CMK'),
+   order(171),
+   active(false)
+);

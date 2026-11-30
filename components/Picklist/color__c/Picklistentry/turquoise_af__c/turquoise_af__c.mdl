@@ -1,0 +1,5 @@
+Picklistentry turquoise_af__c (
+   value('Turquoise AF'),
+   order(443),
+   active(false)
+);

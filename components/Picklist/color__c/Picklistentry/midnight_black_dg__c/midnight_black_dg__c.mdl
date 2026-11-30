@@ -1,0 +1,5 @@
+Picklistentry midnight_black_dg__c (
+   value('Midnight Black DG'),
+   order(217),
+   active(false)
+);

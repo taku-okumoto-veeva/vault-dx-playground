@@ -1,0 +1,5 @@
+Picklistentry hot_pink_lab__c (
+   value('Hot Pink LAB'),
+   order(155),
+   active(true)
+);

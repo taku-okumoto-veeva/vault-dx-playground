@@ -1,0 +1,5 @@
+Picklistentry purple_bbb__c (
+   value('Purple BBB'),
+   order(296),
+   active(false)
+);

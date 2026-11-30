@@ -1,0 +1,5 @@
+Picklistentry scarlett_kg__c (
+   value('Scarlett KG'),
+   order(353),
+   active(false)
+);

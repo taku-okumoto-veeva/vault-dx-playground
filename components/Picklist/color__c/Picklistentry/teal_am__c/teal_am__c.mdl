@@ -1,0 +1,5 @@
+Picklistentry teal_am__c (
+   value('Teal AM'),
+   order(396),
+   active(false)
+);

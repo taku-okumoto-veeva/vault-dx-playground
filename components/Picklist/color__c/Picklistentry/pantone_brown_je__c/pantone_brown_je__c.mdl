@@ -1,0 +1,5 @@
+Picklistentry pantone_brown_je__c (
+   value('Pantone Brown JE'),
+   order(251),
+   active(false)
+);

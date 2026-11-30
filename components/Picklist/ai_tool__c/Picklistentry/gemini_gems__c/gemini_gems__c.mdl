@@ -1,0 +1,5 @@
+Picklistentry gemini_gems__c (
+   value('Gemini Gems'),
+   order(1),
+   active(true)
+);

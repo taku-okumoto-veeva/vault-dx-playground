@@ -1,0 +1,5 @@
+Picklistentry lime_green_js__c (
+   value('Lime Green JS'),
+   order(189),
+   active(false)
+);

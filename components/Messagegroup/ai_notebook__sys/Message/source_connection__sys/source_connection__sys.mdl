@@ -1,0 +1,6 @@
+Message source_connection__sys (
+   label(),
+   active(true),
+   default_value('Source Connection'),
+   system_managed(true)
+);

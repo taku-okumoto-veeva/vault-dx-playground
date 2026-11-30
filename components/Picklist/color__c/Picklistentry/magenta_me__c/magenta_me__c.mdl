@@ -1,0 +1,5 @@
+Picklistentry magenta_me__c (
+   value('Magenta ME'),
+   order(508),
+   active(false)
+);

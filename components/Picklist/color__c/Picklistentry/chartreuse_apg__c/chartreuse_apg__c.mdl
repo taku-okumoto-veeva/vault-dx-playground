@@ -1,0 +1,5 @@
+Picklistentry chartreuse_apg__c (
+   value('Chartreuse APG'),
+   order(72),
+   active(false)
+);

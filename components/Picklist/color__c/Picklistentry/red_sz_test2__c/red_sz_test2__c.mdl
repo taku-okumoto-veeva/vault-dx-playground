@@ -1,0 +1,5 @@
+Picklistentry red_sz_test2__c (
+   value('Red SZ test2'),
+   order(327),
+   active(false)
+);

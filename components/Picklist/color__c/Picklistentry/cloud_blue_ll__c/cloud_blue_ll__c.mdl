@@ -1,0 +1,5 @@
+Picklistentry cloud_blue_ll__c (
+   value('Cloud Blue LL'),
+   order(78),
+   active(false)
+);

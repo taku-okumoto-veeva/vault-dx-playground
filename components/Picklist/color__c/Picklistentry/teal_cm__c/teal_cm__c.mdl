@@ -1,0 +1,5 @@
+Picklistentry teal_cm__c (
+   value('Teal CM'),
+   order(399),
+   active(false)
+);

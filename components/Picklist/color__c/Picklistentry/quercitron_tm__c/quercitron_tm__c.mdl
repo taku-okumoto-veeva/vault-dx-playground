@@ -1,0 +1,5 @@
+Picklistentry quercitron_tm__c (
+   value('Quercitron TM'),
+   order(310),
+   active(false)
+);

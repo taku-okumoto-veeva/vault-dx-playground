@@ -1,0 +1,5 @@
+Picklistentry lilac_vp__c (
+   value('Lilac VP'),
+   order(186),
+   active(false)
+);

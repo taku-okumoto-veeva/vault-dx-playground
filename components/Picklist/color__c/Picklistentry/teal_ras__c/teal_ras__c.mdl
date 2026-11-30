@@ -1,0 +1,5 @@
+Picklistentry teal_ras__c (
+   value('Teal RAS'),
+   order(429),
+   active(false)
+);

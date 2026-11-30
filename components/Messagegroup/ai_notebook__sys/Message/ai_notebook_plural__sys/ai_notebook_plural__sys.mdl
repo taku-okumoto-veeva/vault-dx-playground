@@ -1,0 +1,6 @@
+Message ai_notebook_plural__sys (
+   label(),
+   active(true),
+   default_value('AI Notebooks'),
+   system_managed(true)
+);

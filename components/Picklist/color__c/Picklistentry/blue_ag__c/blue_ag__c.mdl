@@ -1,0 +1,5 @@
+Picklistentry blue_ag__c (
+   value('Blue AG'),
+   order(30),
+   active(false)
+);

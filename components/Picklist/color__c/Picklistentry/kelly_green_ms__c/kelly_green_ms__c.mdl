@@ -1,0 +1,5 @@
+Picklistentry kelly_green_ms__c (
+   value('Kelly Green MS'),
+   order(167),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry mauve_cjs__c (
+   value('Mauve CJS'),
+   order(214),
+   active(false)
+);

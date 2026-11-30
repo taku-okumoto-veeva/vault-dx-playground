@@ -1,0 +1,5 @@
+Picklistentry glaucous_umber_aa__c (
+   value('Glaucous Umber AA'),
+   order(127),
+   active(false)
+);

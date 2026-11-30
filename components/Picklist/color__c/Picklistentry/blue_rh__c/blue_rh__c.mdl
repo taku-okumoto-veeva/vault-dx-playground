@@ -1,0 +1,5 @@
+Picklistentry blue_rh__c (
+   value('Blue RH'),
+   order(40),
+   active(false)
+);

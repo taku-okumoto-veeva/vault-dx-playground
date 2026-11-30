@@ -1,0 +1,5 @@
+Picklistentry moderate_joy__c (
+   value('Moderate Joy'),
+   order(1),
+   active(true)
+);

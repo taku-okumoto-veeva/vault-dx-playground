@@ -1,0 +1,5 @@
+Picklistentry vermell_mra__c (
+   value('Vermell MRA'),
+   order(461),
+   active(true)
+);

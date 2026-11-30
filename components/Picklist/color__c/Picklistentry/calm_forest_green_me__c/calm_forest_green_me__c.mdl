@@ -1,0 +1,5 @@
+Picklistentry calm_forest_green_me__c (
+   value('Calm Forest Green ME'),
+   order(65),
+   active(false)
+);

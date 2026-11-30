@@ -1,0 +1,5 @@
+Picklistentry black_am__c (
+   value('Black AM'),
+   order(22),
+   active(false)
+);

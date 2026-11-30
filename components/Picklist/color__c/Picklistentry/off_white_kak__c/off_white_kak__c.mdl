@@ -1,0 +1,5 @@
+Picklistentry off_white_kak__c (
+   value('Off White KAK'),
+   order(241),
+   active(false)
+);

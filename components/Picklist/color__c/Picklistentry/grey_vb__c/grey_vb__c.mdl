@@ -1,0 +1,5 @@
+Picklistentry grey_vb__c (
+   value('Grey VB'),
+   order(150),
+   active(false)
+);

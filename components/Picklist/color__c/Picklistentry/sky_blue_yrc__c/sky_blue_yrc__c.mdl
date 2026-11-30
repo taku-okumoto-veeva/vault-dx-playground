@@ -1,0 +1,5 @@
+Picklistentry sky_blue_yrc__c (
+   value('Sky Blue YRC'),
+   order(375),
+   active(false)
+);

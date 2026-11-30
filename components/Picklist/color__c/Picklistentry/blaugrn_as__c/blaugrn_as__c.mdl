@@ -1,0 +1,5 @@
+Picklistentry blaugrn_as__c (
+   value('BlaugrÃ¼n AS'),
+   order(27),
+   active(false)
+);

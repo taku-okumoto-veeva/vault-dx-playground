@@ -1,0 +1,5 @@
+Picklistentry ruby_acr__c (
+   value('Ruby ACR'),
+   order(343),
+   active(false)
+);

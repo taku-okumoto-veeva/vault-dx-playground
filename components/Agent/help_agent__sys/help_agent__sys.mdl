@@ -1,0 +1,15 @@
+RECREATE Agent help_agent__sys (
+   label('Help Agent'),
+   active(false),
+   agent_user('[agent]help_agent__sys'),
+   class('Agentclass.com.veeva.vault.system.agent.HelpAgent'),
+   description('Answers user questions from customer procedure notebooks and Vault Help documentation. Use for questions about how to use Vault, customer-specific procedures, or Vault product guidance. Do not use for Vault data queries or document searches.'),
+   document_type(),
+   model_level('ADVANCED'),
+   object(),
+   object_type(),
+   objective(),
+   supplemental_objective(),
+   Agentaction(@Agentaction/index_help_agent_content__sys.mdl),
+   Agentaction(@Agentaction/search_help__sys.mdl)
+);

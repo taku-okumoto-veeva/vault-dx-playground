@@ -1,0 +1,5 @@
+Picklistentry aqua_ecs__c (
+   value('Aqua ECS'),
+   order(8),
+   active(false)
+);

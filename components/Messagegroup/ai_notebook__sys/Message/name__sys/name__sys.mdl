@@ -1,0 +1,6 @@
+Message name__sys (
+   label(),
+   active(true),
+   default_value('Name'),
+   system_managed(true)
+);

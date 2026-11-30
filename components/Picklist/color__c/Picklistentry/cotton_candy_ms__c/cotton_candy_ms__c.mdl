@@ -1,0 +1,5 @@
+Picklistentry cotton_candy_ms__c (
+   value('Cotton Candy MS'),
+   order(85),
+   active(false)
+);

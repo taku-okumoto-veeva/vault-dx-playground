@@ -1,0 +1,5 @@
+Picklistentry cerulean_gwm__c (
+   value('Cerulean GWM'),
+   order(68),
+   active(false)
+);

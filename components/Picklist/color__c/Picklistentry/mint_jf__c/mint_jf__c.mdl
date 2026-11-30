@@ -1,0 +1,5 @@
+Picklistentry mint_jf__c (
+   value('Mint JF'),
+   order(220),
+   active(false)
+);

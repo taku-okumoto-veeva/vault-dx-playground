@@ -1,0 +1,5 @@
+Picklistentry teal_ds__c (
+   value('Teal DS'),
+   order(400),
+   active(false)
+);

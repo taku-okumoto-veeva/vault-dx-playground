@@ -1,0 +1,6 @@
+Message allow_connections__sys (
+   label(),
+   active(true),
+   default_value('Allow Connections'),
+   system_managed(true)
+);

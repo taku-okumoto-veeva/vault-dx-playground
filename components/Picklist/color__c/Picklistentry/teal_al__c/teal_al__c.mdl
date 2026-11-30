@@ -1,0 +1,5 @@
+Picklistentry teal_al__c (
+   value('Teal AL'),
+   order(388),
+   active(false)
+);

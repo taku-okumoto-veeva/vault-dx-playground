@@ -1,0 +1,6 @@
+Message ai_notebook__sys (
+   label(),
+   active(true),
+   default_value('AI Notebook'),
+   system_managed(true)
+);

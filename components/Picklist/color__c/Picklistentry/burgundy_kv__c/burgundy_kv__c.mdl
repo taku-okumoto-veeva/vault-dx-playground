@@ -1,0 +1,5 @@
+Picklistentry burgundy_kv__c (
+   value('Burgundy KV'),
+   order(515),
+   active(false)
+);

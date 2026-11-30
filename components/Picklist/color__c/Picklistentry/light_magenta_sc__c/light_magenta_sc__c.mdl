@@ -1,0 +1,5 @@
+Picklistentry light_magenta_sc__c (
+   value('Light Magenta SC'),
+   order(179),
+   active(false)
+);

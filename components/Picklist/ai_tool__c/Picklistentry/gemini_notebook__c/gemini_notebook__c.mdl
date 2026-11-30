@@ -1,0 +1,5 @@
+Picklistentry gemini_notebook__c (
+   value('Gemini Notebook'),
+   order(2),
+   active(true)
+);

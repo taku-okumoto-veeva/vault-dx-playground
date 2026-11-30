@@ -1,0 +1,5 @@
+Picklistentry pink_ijt__c (
+   value('Pink IJT'),
+   order(275),
+   active(false)
+);

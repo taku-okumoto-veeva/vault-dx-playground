@@ -1,0 +1,5 @@
+Picklistentry claude_cowork__c (
+   value('Claude Cowork'),
+   order(4),
+   active(true)
+);

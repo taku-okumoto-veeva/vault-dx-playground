@@ -1,0 +1,5 @@
+Picklistentry green_jg__c (
+   value('Green JG'),
+   order(140),
+   active(false)
+);

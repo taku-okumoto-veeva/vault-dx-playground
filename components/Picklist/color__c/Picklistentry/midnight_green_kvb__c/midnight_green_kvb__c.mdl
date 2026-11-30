@@ -1,0 +1,5 @@
+Picklistentry midnight_green_kvb__c (
+   value('Midnight Green KVB'),
+   order(218),
+   active(false)
+);

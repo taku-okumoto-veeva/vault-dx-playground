@@ -1,0 +1,5 @@
+Picklistentry periwinkle_mg__c (
+   value('Periwinkle MG'),
+   order(510),
+   active(false)
+);

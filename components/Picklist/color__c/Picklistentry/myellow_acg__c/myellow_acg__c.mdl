@@ -1,0 +1,5 @@
+Picklistentry myellow_acg__c (
+   value('Myellow ACG'),
+   order(228),
+   active(false)
+);

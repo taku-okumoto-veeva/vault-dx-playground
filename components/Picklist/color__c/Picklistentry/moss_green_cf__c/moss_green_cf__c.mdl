@@ -1,0 +1,5 @@
+Picklistentry moss_green_cf__c (
+   value('Moss Green CF'),
+   order(222),
+   active(false)
+);

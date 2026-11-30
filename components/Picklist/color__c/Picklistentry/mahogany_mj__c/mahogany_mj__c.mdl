@@ -1,0 +1,5 @@
+Picklistentry mahogany_mj__c (
+   value('Mahogany MJ'),
+   order(203),
+   active(false)
+);

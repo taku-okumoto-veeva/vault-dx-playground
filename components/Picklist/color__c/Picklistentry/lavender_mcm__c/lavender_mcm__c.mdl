@@ -1,0 +1,5 @@
+Picklistentry lavender_mcm__c (
+   value('Lavender MCM'),
+   order(173),
+   active(false)
+);

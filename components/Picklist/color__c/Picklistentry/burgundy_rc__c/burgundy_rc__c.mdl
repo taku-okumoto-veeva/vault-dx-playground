@@ -1,0 +1,5 @@
+Picklistentry burgundy_rc__c (
+   value('Burgundy RC'),
+   order(59),
+   active(false)
+);

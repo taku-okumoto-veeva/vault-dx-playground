@@ -1,0 +1,5 @@
+Picklistentry black_rl__c (
+   value('Black RL'),
+   order(25),
+   active(false)
+);

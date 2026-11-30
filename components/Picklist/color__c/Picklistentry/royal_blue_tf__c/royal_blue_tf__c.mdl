@@ -1,0 +1,5 @@
+Picklistentry royal_blue_tf__c (
+   value('Royal Blue TF'),
+   order(340),
+   active(false)
+);

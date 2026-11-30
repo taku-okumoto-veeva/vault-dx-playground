@@ -1,0 +1,5 @@
+Picklistentry green_fh__c (
+   value('Green FH'),
+   order(138),
+   active(false)
+);

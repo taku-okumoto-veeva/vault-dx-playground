@@ -1,0 +1,5 @@
+Picklistentry teal_yk__c (
+   value('Teal YK'),
+   order(436),
+   active(false)
+);

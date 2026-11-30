@@ -1,0 +1,5 @@
+Picklistentry gemini_chat__c (
+   value('Gemini Chat'),
+   order(0),
+   active(true)
+);

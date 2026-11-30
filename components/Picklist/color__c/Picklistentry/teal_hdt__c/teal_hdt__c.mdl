@@ -1,0 +1,5 @@
+Picklistentry teal_hdt__c (
+   value('Teal HDT'),
+   order(407),
+   active(false)
+);

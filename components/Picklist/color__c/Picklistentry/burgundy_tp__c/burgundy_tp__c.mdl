@@ -1,0 +1,5 @@
+Picklistentry burgundy_tp__c (
+   value('Burgundy TP'),
+   order(550),
+   active(false)
+);

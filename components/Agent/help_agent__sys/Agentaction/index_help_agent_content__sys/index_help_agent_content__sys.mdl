@@ -1,0 +1,12 @@
+Agentaction index_help_agent_content__sys (
+   label('Index Help Agent Content'),
+   active(false),
+   api_access(false),
+   description('Indexes the Help Agent Content'),
+   hide_in_chat(),
+   instructions(),
+   supplemental_instructions(),
+   support_chat(false),
+   tool_evaluation('AUTO'),
+   tool_evaluation_required_tool()
+);

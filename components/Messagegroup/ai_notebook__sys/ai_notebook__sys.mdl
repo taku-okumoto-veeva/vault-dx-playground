@@ -1,0 +1,16 @@
+RECREATE Messagegroup ai_notebook__sys (
+   label('AI Notebook Messages'),
+   active(true),
+   Message(@Message/ai_notebook__sys.mdl),
+   Message(@Message/ai_notebook_plural__sys.mdl),
+   Message(@Message/allow_connections__sys.mdl),
+   Message(@Message/api_name__sys.mdl),
+   Message(@Message/description__sys.mdl),
+   Message(@Message/name__sys.mdl),
+   Message(@Message/notebook_field__sys.mdl),
+   Message(@Message/notebook_field_plural__sys.mdl),
+   Message(@Message/source_connection__sys.mdl),
+   Message(@Message/source_notebook__sys.mdl),
+   Message(@Message/system_managed__sys.mdl),
+   Message(@Message/type__sys.mdl)
+);

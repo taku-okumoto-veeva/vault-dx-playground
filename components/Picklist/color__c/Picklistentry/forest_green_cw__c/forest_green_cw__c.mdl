@@ -1,0 +1,5 @@
+Picklistentry forest_green_cw__c (
+   value('Forest Green CW'),
+   order(118),
+   active(false)
+);

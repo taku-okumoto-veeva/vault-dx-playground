@@ -1,0 +1,5 @@
+Picklistentry citron_mac__c (
+   value('Citron MAC'),
+   order(77),
+   active(true)
+);

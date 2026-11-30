@@ -1,0 +1,5 @@
+Picklistentry dark_orange_wh__c (
+   value('Dark Orange WH'),
+   order(102),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry red_dsz__c (
+   value('Red DSZ'),
+   order(320),
+   active(false)
+);

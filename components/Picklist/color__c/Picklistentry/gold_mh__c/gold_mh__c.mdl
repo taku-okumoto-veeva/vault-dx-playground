@@ -1,0 +1,5 @@
+Picklistentry gold_mh__c (
+   value('Gold MH'),
+   order(130),
+   active(false)
+);

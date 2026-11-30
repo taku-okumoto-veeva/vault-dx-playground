@@ -1,0 +1,5 @@
+Picklistentry fakecolor_jr__c (
+   value('FAKECOLOR JR'),
+   order(113),
+   active(false)
+);

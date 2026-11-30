@@ -1,0 +1,5 @@
+Picklistentry white_nif__c (
+   value('White NIF'),
+   order(541),
+   active(false)
+);

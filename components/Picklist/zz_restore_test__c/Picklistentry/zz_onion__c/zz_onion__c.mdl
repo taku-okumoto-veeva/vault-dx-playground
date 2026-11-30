@@ -1,0 +1,5 @@
+Picklistentry zz_onion__c (
+   value('onion'),
+   order(2),
+   active(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry burgundy_cs__c (
+   value('Burgundy CS'),
+   order(57),
+   active(false)
+);

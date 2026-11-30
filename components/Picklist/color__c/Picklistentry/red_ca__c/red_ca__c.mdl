@@ -1,0 +1,5 @@
+Picklistentry red_ca__c (
+   value('Red CA'),
+   order(319),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry teal_ec__c (
+   value('Teal EC'),
+   order(401),
+   active(false)
+);

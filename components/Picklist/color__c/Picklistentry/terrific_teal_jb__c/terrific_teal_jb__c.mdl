@@ -1,0 +1,5 @@
+Picklistentry terrific_teal_jb__c (
+   value('Terrific Teal JB'),
+   order(439),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry turquoise_lw__c (
+   value('Turquoise LW'),
+   order(8),
+   active(false)
+);

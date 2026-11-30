@@ -1,0 +1,5 @@
+Picklistentry purple_sp__c (
+   value('Purple SP'),
+   order(307),
+   active(false)
+);

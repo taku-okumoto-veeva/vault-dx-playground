@@ -1,0 +1,5 @@
+Picklistentry red_mi__c (
+   value('Red MI'),
+   order(539),
+   active(false)
+);

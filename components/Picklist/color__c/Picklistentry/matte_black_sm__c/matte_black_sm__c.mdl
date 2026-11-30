@@ -1,0 +1,5 @@
+Picklistentry matte_black_sm__c (
+   value('Matte Black SM'),
+   order(212),
+   active(false)
+);

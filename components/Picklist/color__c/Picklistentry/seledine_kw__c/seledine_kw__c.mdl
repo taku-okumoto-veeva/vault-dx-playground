@@ -1,0 +1,5 @@
+Picklistentry seledine_kw__c (
+   value('Seledine KW'),
+   order(356),
+   active(false)
+);

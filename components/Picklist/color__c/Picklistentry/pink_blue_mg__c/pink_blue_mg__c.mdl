@@ -1,0 +1,5 @@
+Picklistentry pink_blue_mg__c (
+   value('Pink Blue MG'),
+   order(268),
+   active(false)
+);

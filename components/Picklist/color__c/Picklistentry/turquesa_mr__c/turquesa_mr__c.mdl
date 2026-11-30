@@ -1,0 +1,5 @@
+Picklistentry turquesa_mr__c (
+   value('Turquesa MR'),
+   order(442),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry teal_sw__c (
+   value('Teal SW'),
+   order(433),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry brazilyellow_pm__c (
+   value('Brazil-Yellow PM'),
+   order(48),
+   active(false)
+);

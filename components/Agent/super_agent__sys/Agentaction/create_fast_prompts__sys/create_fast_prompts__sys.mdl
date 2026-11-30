@@ -1,0 +1,12 @@
+Agentaction create_fast_prompts__sys (
+   label('Create Fast Prompts'),
+   active(true),
+   api_access(false),
+   description('Create reusable question and solution summaries that capture how to handle a user''s request, so a similar request in the future can be answered faster and more consistently. The user''s message (as interpreted in meaning and intent) along with the approach taken to fulfill it is saved.'),
+   hide_in_chat(),
+   instructions(),
+   supplemental_instructions(),
+   support_chat(false),
+   tool_evaluation('AUTO'),
+   tool_evaluation_required_tool()
+);

@@ -1,0 +1,5 @@
+Picklistentry redish_mauve_ac__c (
+   value('Redish Mauve AC'),
+   order(334),
+   active(false)
+);

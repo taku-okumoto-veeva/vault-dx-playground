@@ -1,0 +1,12 @@
+Agentaction search_help__sys (
+   label('Search Help'),
+   active(false),
+   api_access(true),
+   description('Searches customer procedure notebooks and Vault Help documentation to answer a user question about how to use Vault or customer-specific procedures.'),
+   hide_in_chat(),
+   instructions(),
+   supplemental_instructions(),
+   support_chat(false),
+   tool_evaluation('AUTO'),
+   tool_evaluation_required_tool()
+);

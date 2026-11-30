@@ -1,0 +1,5 @@
+Picklistentry teal_lb__c (
+   value('Teal LB'),
+   order(413),
+   active(false)
+);

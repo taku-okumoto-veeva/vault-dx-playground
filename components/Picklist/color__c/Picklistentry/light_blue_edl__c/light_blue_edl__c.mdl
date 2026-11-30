@@ -1,0 +1,5 @@
+Picklistentry light_blue_edl__c (
+   value('Light Blue EDL'),
+   order(176),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry light_brown_wl__c (
+   value('Light Brown WL'),
+   order(178),
+   active(false)
+);

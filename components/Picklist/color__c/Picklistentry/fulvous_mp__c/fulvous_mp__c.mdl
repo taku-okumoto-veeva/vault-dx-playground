@@ -1,0 +1,5 @@
+Picklistentry fulvous_mp__c (
+   value('Fulvous MP'),
+   order(486),
+   active(false)
+);

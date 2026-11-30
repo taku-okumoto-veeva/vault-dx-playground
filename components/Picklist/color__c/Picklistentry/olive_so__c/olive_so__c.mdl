@@ -1,0 +1,5 @@
+Picklistentry olive_so__c (
+   value('Olive SO'),
+   order(244),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry pink_hr__c (
+   value('Pink HR'),
+   order(273),
+   active(false)
+);

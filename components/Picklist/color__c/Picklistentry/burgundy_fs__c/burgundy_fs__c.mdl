@@ -1,0 +1,5 @@
+Picklistentry burgundy_fs__c (
+   value('Burgundy FS'),
+   order(58),
+   active(false)
+);

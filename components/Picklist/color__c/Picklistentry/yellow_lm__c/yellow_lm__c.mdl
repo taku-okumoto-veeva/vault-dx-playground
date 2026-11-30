@@ -1,0 +1,5 @@
+Picklistentry yellow_lm__c (
+   value('Yellow LM'),
+   order(528),
+   active(false)
+);

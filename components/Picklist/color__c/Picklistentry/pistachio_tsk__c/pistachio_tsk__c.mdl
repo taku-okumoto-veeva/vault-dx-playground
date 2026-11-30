@@ -1,0 +1,5 @@
+Picklistentry pistachio_tsk__c (
+   value('Pistachio TSK'),
+   order(284),
+   active(false)
+);

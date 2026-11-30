@@ -1,0 +1,5 @@
+Picklistentry emerald_vc__c (
+   value('Emerald VC'),
+   order(111),
+   active(false)
+);

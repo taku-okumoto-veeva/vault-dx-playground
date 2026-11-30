@@ -1,0 +1,5 @@
+Picklistentry cyan_jf__c (
+   value('Cyan JF'),
+   order(93),
+   active(false)
+);

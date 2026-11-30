@@ -1,0 +1,5 @@
+Picklistentry dusty_rose_lh__c (
+   value('Dusty Rose LH'),
+   order(106),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry super_light_blue_ac__c (
+   value('Super Light Blue AC'),
+   order(381),
+   active(false)
+);

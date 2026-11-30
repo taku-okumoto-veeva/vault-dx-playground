@@ -1,0 +1,5 @@
+Picklistentry yellow_ih__c (
+   value('Yellow IH'),
+   order(475),
+   active(false)
+);

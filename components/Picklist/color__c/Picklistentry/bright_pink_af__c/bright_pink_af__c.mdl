@@ -1,0 +1,5 @@
+Picklistentry bright_pink_af__c (
+   value('Bright Pink AF'),
+   order(50),
+   active(false)
+);

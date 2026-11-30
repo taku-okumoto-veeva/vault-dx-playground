@@ -1,0 +1,5 @@
+Picklistentry super_blue_lb__c (
+   value('Super Blue LB'),
+   order(378),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry regulatory__c (
+   value('Regulatory'),
+   order(4),
+   active(true)
+);

@@ -1,0 +1,5 @@
+Picklistentry teal_tn__c (
+   value('Teal TN'),
+   order(437),
+   active(false)
+);

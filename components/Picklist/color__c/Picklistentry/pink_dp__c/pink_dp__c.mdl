@@ -1,0 +1,5 @@
+Picklistentry pink_dp__c (
+   value('Pink DP'),
+   order(270),
+   active(false)
+);

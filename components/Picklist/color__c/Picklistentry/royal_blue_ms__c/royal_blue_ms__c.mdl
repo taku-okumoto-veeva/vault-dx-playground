@@ -1,0 +1,5 @@
+Picklistentry royal_blue_ms__c (
+   value('Royal Blue MS'),
+   order(344),
+   active(false)
+);

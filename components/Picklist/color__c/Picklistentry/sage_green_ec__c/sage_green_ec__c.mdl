@@ -1,0 +1,5 @@
+Picklistentry sage_green_ec__c (
+   value('Sage Green EC'),
+   order(347),
+   active(false)
+);

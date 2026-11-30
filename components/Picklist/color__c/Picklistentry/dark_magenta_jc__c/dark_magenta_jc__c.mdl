@@ -1,0 +1,5 @@
+Picklistentry dark_magenta_jc__c (
+   value('Dark Magenta JC'),
+   order(101),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry violet_mgh__c (
+   value('Violet MGH'),
+   order(469),
+   active(false)
+);

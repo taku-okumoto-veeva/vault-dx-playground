@@ -1,0 +1,5 @@
+Picklistentry very_very_bright_orange_lc__c (
+   value('Very Very Bright Orange LC'),
+   order(497),
+   active(false)
+);

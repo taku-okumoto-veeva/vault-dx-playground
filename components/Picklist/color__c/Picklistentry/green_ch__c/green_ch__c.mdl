@@ -1,0 +1,5 @@
+Picklistentry green_ch__c (
+   value('Green CH'),
+   order(136),
+   active(false)
+);

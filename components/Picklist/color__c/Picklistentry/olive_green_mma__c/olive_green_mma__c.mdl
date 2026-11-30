@@ -1,0 +1,5 @@
+Picklistentry olive_green_mma__c (
+   value('Olive Green MMA'),
+   order(534),
+   active(false)
+);

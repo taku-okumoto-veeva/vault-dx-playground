@@ -1,0 +1,5 @@
+Picklistentry purple_rmk__c (
+   value('Purple RMK'),
+   order(304),
+   active(false)
+);

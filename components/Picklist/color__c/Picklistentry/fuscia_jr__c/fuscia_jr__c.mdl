@@ -1,0 +1,5 @@
+Picklistentry fuscia_jr__c (
+   value('Fuscia JR'),
+   order(124),
+   active(false)
+);

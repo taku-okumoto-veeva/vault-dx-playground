@@ -1,0 +1,5 @@
+Picklistentry lavendar_rr__c (
+   value('Lavendar RR'),
+   order(170),
+   active(false)
+);

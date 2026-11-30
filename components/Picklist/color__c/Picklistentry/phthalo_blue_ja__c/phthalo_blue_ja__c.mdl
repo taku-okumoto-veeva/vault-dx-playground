@@ -1,0 +1,5 @@
+Picklistentry phthalo_blue_ja__c (
+   value('Phthalo Blue JA'),
+   order(261),
+   active(false)
+);

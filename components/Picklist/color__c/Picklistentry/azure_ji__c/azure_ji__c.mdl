@@ -1,0 +1,5 @@
+Picklistentry azure_ji__c (
+   value('Azure JI'),
+   order(15),
+   active(false)
+);

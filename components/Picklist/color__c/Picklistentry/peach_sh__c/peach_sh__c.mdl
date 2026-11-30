@@ -1,0 +1,5 @@
+Picklistentry peach_sh__c (
+   value('Peach SH'),
+   order(503),
+   active(false)
+);

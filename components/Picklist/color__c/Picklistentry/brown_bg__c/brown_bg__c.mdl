@@ -1,0 +1,5 @@
+Picklistentry brown_bg__c (
+   value('Brown BG'),
+   order(53),
+   active(false)
+);

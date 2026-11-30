@@ -1,0 +1,5 @@
+Picklistentry rosso_gm__c (
+   value('Rosso GM'),
+   order(537),
+   active(false)
+);

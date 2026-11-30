@@ -1,0 +1,5 @@
+Picklistentry red_ow__c (
+   value('Red OW'),
+   order(325),
+   active(false)
+);

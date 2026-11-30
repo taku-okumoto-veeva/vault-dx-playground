@@ -1,0 +1,5 @@
+Picklistentry stefan_test__c (
+   value('Stefan test'),
+   order(4),
+   active(true)
+);

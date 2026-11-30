@@ -1,0 +1,5 @@
+Picklistentry mint_green_mz__c (
+   value('Mint Green MZ'),
+   order(219),
+   active(false)
+);

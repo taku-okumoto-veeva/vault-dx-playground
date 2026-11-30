@@ -1,0 +1,5 @@
+Picklistentry sky_blue_lc__c (
+   value('Sky Blue LC'),
+   order(368),
+   active(false)
+);

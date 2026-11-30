@@ -1,0 +1,5 @@
+Picklistentry glacier_ms__c (
+   value('Glacier MS'),
+   order(126),
+   active(false)
+);

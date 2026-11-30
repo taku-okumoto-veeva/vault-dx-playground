@@ -1,0 +1,5 @@
+Picklistentry green_mzs__c (
+   value('Green MZS'),
+   order(142),
+   active(false)
+);

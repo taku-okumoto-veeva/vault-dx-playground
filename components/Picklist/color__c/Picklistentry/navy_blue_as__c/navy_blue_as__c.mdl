@@ -1,0 +1,5 @@
+Picklistentry navy_blue_as__c (
+   value('Navy Blue AS'),
+   order(230),
+   active(false)
+);

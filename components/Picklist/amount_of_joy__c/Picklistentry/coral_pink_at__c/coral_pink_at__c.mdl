@@ -1,0 +1,5 @@
+Picklistentry coral_pink_at__c (
+   value('Coral Pink AT'),
+   order(15),
+   active(false)
+);

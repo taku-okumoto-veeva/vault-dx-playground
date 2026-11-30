@@ -1,0 +1,5 @@
+Picklistentry turquoise_ap__c (
+   value('Turquoise AP'),
+   order(448),
+   active(false)
+);

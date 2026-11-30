@@ -1,0 +1,5 @@
+Picklistentry blue_ws__c (
+   value('Blue WS'),
+   order(46),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry teal_mo__c (
+   value('Teal MO'),
+   order(424),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry burgundy_ws__c (
+   value('Burgundy WS'),
+   order(60),
+   active(false)
+);

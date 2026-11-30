@@ -1,0 +1,5 @@
+Picklistentry electric_violet_cs__c (
+   value('Electric Violet CS'),
+   order(107),
+   active(false)
+);

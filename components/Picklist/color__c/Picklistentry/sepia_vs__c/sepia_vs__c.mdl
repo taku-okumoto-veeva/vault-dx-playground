@@ -1,0 +1,5 @@
+Picklistentry sepia_vs__c (
+   value('Sepia VS'),
+   order(357),
+   active(false)
+);

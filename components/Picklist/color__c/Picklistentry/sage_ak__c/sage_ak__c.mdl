@@ -1,0 +1,5 @@
+Picklistentry sage_ak__c (
+   value('Sage AK'),
+   order(346),
+   active(false)
+);

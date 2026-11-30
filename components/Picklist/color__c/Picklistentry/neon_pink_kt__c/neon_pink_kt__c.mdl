@@ -1,0 +1,5 @@
+Picklistentry neon_pink_kt__c (
+   value('Neon Pink KT'),
+   order(494),
+   active(false)
+);

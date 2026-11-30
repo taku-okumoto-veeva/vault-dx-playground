@@ -1,0 +1,5 @@
+Picklistentry magenta_bjo__c (
+   value('Magenta BJO'),
+   order(195),
+   active(false)
+);

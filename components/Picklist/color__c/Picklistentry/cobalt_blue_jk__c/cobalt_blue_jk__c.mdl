@@ -1,0 +1,5 @@
+Picklistentry cobalt_blue_jk__c (
+   value('Cobalt Blue JK'),
+   order(521),
+   active(false)
+);

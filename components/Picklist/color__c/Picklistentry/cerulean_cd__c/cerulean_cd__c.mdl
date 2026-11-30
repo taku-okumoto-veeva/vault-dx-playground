@@ -1,0 +1,5 @@
+Picklistentry cerulean_cd__c (
+   value('Cerulean CD'),
+   order(490),
+   active(false)
+);

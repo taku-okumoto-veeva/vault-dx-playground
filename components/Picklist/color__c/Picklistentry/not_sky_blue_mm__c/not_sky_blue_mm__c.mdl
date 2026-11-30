@@ -1,0 +1,5 @@
+Picklistentry not_sky_blue_mm__c (
+   value('NOT Sky Blue MM'),
+   order(237),
+   active(false)
+);

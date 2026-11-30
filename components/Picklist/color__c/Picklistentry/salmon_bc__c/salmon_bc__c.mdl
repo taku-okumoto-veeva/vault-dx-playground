@@ -1,0 +1,5 @@
+Picklistentry salmon_bc__c (
+   value('Salmon BC'),
+   order(526),
+   active(false)
+);

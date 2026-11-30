@@ -1,0 +1,5 @@
+Picklistentry coral_blue_5_bs__c (
+   value('Coral Blue #5 BS'),
+   order(81),
+   active(false)
+);

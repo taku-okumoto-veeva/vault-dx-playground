@@ -1,0 +1,5 @@
+Picklistentry purple_mdm__c (
+   value('Purple MDM'),
+   order(302),
+   active(false)
+);

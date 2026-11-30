@@ -1,0 +1,6 @@
+Message notebook_field_plural__sys (
+   label(),
+   active(true),
+   default_value('Notebook Fields'),
+   system_managed(true)
+);

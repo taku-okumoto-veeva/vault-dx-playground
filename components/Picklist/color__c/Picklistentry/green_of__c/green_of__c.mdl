@@ -1,0 +1,5 @@
+Picklistentry green_of__c (
+   value('Green OF'),
+   order(144),
+   active(false)
+);

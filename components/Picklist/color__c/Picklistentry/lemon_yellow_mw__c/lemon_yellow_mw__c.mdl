@@ -1,0 +1,5 @@
+Picklistentry lemon_yellow_mw__c (
+   value('Lemon Yellow MW'),
+   order(175),
+   active(false)
+);

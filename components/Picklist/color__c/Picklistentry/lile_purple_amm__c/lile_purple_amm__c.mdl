@@ -1,0 +1,5 @@
+Picklistentry lile_purple_amm__c (
+   value('Lile Purple AMM'),
+   order(188),
+   active(false)
+);

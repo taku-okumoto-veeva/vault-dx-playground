@@ -1,0 +1,5 @@
+Picklistentry black_hy__c (
+   value('Black HY'),
+   order(24),
+   active(false)
+);

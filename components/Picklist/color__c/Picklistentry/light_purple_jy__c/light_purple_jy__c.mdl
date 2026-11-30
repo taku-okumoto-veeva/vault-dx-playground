@@ -1,0 +1,5 @@
+Picklistentry light_purple_jy__c (
+   value('Light Purple JY'),
+   order(181),
+   active(false)
+);

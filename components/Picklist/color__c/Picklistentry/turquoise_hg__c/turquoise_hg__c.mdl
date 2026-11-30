@@ -1,0 +1,5 @@
+Picklistentry turquoise_hg__c (
+   value('Turquoise HG'),
+   order(447),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry turquoise_tr__c (
+   value('Turquoise TR'),
+   order(454),
+   active(false)
+);

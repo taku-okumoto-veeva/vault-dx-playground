@@ -1,0 +1,5 @@
+Picklistentry hot_pink_ws__c (
+   value('Hot Pink WS'),
+   order(156),
+   active(false)
+);

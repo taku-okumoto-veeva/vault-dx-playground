@@ -1,0 +1,5 @@
+Picklistentry cerulean_ed__c (
+   value('Cerulean ED'),
+   order(496),
+   active(false)
+);

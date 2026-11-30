@@ -1,0 +1,5 @@
+Picklistentry red_cs__c (
+   value('Red - CS'),
+   order(314),
+   active(false)
+);

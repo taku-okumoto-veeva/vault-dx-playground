@@ -1,0 +1,5 @@
+Picklistentry pink_sh__c (
+   value('Pink SH'),
+   order(281),
+   active(false)
+);

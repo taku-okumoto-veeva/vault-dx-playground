@@ -1,0 +1,5 @@
+Picklistentry beige_ts__c (
+   value('Beige TS'),
+   order(20),
+   active(false)
+);

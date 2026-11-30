@@ -1,0 +1,5 @@
+Picklistentry magenta_jq__c (
+   value('Magenta JQ'),
+   order(198),
+   active(false)
+);

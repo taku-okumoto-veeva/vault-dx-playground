@@ -1,0 +1,5 @@
+Picklistentry cerulean_ag__c (
+   value('Cerulean AG'),
+   order(67),
+   active(false)
+);

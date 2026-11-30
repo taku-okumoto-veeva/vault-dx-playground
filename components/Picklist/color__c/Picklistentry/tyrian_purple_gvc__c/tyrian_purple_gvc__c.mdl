@@ -1,0 +1,5 @@
+Picklistentry tyrian_purple_gvc__c (
+   value('Tyrian Purple GVC'),
+   order(457),
+   active(false)
+);

@@ -1,0 +1,17 @@
+Field description__c (
+   label('Primary Task Description'),
+   type('LongText'),
+   active(true),
+   description(),
+   required(true),
+   max_length(3200),
+   help_content(),
+   list_column(false),
+   order(11),
+   no_copy(false),
+   lookup_relationship_name(),
+   lookup_source_field(),
+   encrypted(false),
+   editable(true),
+   control_binding()
+);

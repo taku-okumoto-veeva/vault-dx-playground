@@ -1,0 +1,4 @@
+Typefield domain__c (
+   source('standard'),
+   required(true)
+);

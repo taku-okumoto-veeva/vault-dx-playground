@@ -1,0 +1,5 @@
+Picklistentry raincloud_grey_kk__c (
+   value('Raincloud Grey KK'),
+   order(315),
+   active(false)
+);

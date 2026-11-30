@@ -1,0 +1,5 @@
+Picklistentry blood_red_rl__c (
+   value('Blood Red RL'),
+   order(28),
+   active(false)
+);

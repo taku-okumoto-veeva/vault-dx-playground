@@ -1,0 +1,5 @@
+Picklistentry sky_blue_gs__c (
+   value('Sky Blue GS'),
+   order(364),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry lilac_tg__c (
+   value('Lilac TG'),
+   order(185),
+   active(true)
+);

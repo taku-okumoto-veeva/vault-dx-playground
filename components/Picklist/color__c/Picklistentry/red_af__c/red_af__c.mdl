@@ -1,0 +1,5 @@
+Picklistentry red_af__c (
+   value('Red AF'),
+   order(317),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry coral_ac__c (
+   value('Coral AC'),
+   order(80),
+   active(false)
+);

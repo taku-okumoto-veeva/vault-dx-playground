@@ -1,0 +1,5 @@
+Picklistentry naranja_tm__c (
+   value('Naranja TM'),
+   order(229),
+   active(false)
+);

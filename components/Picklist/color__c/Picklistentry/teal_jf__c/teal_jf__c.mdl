@@ -1,0 +1,5 @@
+Picklistentry teal_jf__c (
+   value('Teal JF'),
+   order(409),
+   active(false)
+);

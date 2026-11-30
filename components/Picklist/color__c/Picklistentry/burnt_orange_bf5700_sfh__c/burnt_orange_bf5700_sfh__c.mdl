@@ -1,0 +1,5 @@
+Picklistentry burnt_orange_bf5700_sfh__c (
+   value('Burnt Orange #BF5700 SFH'),
+   order(61),
+   active(false)
+);

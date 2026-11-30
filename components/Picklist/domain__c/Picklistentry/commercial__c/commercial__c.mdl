@@ -1,0 +1,5 @@
+Picklistentry commercial__c (
+   value('Commercial'),
+   order(1),
+   active(true)
+);

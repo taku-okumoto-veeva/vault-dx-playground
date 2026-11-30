@@ -1,0 +1,5 @@
+Picklistentry pickle_pn__c (
+   value('Pickle PN'),
+   order(262),
+   active(false)
+);

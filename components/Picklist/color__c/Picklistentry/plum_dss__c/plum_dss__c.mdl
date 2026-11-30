@@ -1,0 +1,5 @@
+Picklistentry plum_dss__c (
+   value('Plum DSS'),
+   order(286),
+   active(false)
+);

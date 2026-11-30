@@ -1,0 +1,5 @@
+Picklistentry teal_kqc__c (
+   value('Teal KQC'),
+   order(412),
+   active(true)
+);

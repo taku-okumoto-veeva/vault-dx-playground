@@ -1,0 +1,5 @@
+Picklistentry yellow_rk__c (
+   value('Yellow RK'),
+   order(477),
+   active(false)
+);

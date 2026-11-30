@@ -1,0 +1,5 @@
+Picklistentry ocean_blue_sc__c (
+   value('Ocean Blue SC'),
+   order(238),
+   active(false)
+);

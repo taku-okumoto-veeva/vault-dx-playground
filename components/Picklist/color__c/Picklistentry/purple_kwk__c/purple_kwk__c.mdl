@@ -1,0 +1,5 @@
+Picklistentry purple_kwk__c (
+   value('Purple KWK'),
+   order(303),
+   active(false)
+);

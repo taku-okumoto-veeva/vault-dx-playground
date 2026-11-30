@@ -1,0 +1,5 @@
+Picklistentry crimson_er__c (
+   value('Crimson ER'),
+   order(86),
+   active(false)
+);
