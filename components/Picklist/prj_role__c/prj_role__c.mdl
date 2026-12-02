@@ -1,0 +1,9 @@
+RECREATE Picklist prj_role__c (
+   label('Project Role'),
+   active(true),
+   Picklistentry(@Picklistentry/prj_project_manager__c.mdl),
+   Picklistentry(@Picklistentry/prj_configuration_specialist__c.mdl),
+   Picklistentry(@Picklistentry/prj_functional_analyst__c.mdl),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

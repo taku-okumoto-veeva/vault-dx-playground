@@ -1,0 +1,5 @@
+Picklistentry polar_bear_ks__c (
+   value('Polar Bear KS'),
+   order(577),
+   active(false)
+);

@@ -1,5 +1,5 @@
 Picklistentry olc_subchecklist_design__sys (
    value('Sub-Checklist Design'),
-   order(20),
+   order(21),
    active(true)
 );

@@ -1,0 +1,7 @@
+Objectlifecyclepermission owner_read__c (
+   states('Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+   role('Objectlifecyclerole.owner__v'),
+   permission('Read')
+);

@@ -1,0 +1,5 @@
+Picklistentry cobalt_blue_ny__c (
+   value('Cobalt Blue NY'),
+   order(570),
+   active(false)
+);

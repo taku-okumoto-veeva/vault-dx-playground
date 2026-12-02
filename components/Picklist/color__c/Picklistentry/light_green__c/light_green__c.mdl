@@ -1,5 +1,0 @@
-Picklistentry light_green__c (
-   value('Light green'),
-   order(552),
-   active(true)
-);

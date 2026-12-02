@@ -1,0 +1,5 @@
+Picklistentry tm_blue__c (
+   value('tm-blue'),
+   order(552),
+   active(false)
+);

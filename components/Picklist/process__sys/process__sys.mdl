@@ -14,6 +14,7 @@ RECREATE Picklist process__sys (
    Picklistentry(@Picklistentry/olc_glossary_definition__sys.mdl),
    Picklistentry(@Picklistentry/olc_legal_hold__sys.mdl),
    Picklistentry(@Picklistentry/olc_match_text_variation__sys.mdl),
+   Picklistentry(@Picklistentry/olc_project__sys.mdl),
    Picklistentry(@Picklistentry/olc_question_design__sys.mdl),
    Picklistentry(@Picklistentry/olc_question_design_reference_doc__sys.mdl),
    Picklistentry(@Picklistentry/olc_redaction__sys.mdl),
@@ -28,6 +29,7 @@ RECREATE Picklist process__sys (
    Picklistentry(@Picklistentry/olc_validation_tracker__sys.mdl),
    Picklistentry(@Picklistentry/olc_validation_tracker_child__sys.mdl),
    Picklistentry(@Picklistentry/olc_vault_membership__sys.mdl),
+   Picklistentry(@Picklistentry/olc_weekly_hours__sys.mdl),
    system_managed(true),
    order_type('value_label_asc__sys')
 );

@@ -1,0 +1,5 @@
+Picklistentry indigo_blue_crb__c (
+   value('Indigo Blue CRB'),
+   order(572),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry y_2003__c (
+   value('2003'),
+   order(10),
+   active(true)
+);

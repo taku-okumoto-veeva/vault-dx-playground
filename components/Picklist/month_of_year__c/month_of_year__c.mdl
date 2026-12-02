@@ -1,0 +1,18 @@
+RECREATE Picklist month_of_year__c (
+   label('Month of Year'),
+   active(true),
+   Picklistentry(@Picklistentry/january__c.mdl),
+   Picklistentry(@Picklistentry/february__c.mdl),
+   Picklistentry(@Picklistentry/march__c.mdl),
+   Picklistentry(@Picklistentry/april__c.mdl),
+   Picklistentry(@Picklistentry/may__c.mdl),
+   Picklistentry(@Picklistentry/june__c.mdl),
+   Picklistentry(@Picklistentry/july__c.mdl),
+   Picklistentry(@Picklistentry/august__c.mdl),
+   Picklistentry(@Picklistentry/september__c.mdl),
+   Picklistentry(@Picklistentry/october__c.mdl),
+   Picklistentry(@Picklistentry/november__c.mdl),
+   Picklistentry(@Picklistentry/december__c.mdl),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

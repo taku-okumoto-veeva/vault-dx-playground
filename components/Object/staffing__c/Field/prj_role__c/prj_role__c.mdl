@@ -1,0 +1,18 @@
+Field prj_role__c (
+   label('Role'),
+   type('Picklist'),
+   active(true),
+   description('Role the resource plays on the project.'),
+   required(false),
+   unique(false),
+   help_content(),
+   list_column(true),
+   order(4),
+   multi_value(false),
+   picklist('Picklist.prj_role__c'),
+   no_copy(false),
+   lookup_relationship_name(),
+   lookup_source_field(),
+   editable(true),
+   control_binding()
+);

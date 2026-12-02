@@ -1,0 +1,4 @@
+Typefield prj_staffing__c (
+   source('standard'),
+   required(true)
+);

@@ -1,0 +1,4 @@
+Typefield prj_week_starting__c (
+   source('standard'),
+   required(true)
+);

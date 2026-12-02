@@ -1,0 +1,5 @@
+Picklistentry blue_nc__c (
+   value('Blue NC'),
+   order(574),
+   active(false)
+);

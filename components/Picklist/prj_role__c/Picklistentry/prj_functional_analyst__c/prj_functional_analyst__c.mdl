@@ -1,0 +1,5 @@
+Picklistentry prj_functional_analyst__c (
+   value('Functional Analyst'),
+   order(2),
+   active(true)
+);

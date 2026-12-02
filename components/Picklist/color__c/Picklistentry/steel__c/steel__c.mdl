@@ -1,0 +1,5 @@
+Picklistentry steel__c (
+   value('Steel'),
+   order(567),
+   active(true)
+);

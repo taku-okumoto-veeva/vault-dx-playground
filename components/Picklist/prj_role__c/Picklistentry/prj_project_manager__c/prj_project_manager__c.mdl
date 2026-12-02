@@ -1,0 +1,5 @@
+Picklistentry prj_project_manager__c (
+   value('Project Manager'),
+   order(0),
+   active(true)
+);

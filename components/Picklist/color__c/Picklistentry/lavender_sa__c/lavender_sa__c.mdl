@@ -1,0 +1,5 @@
+Picklistentry lavender_sa__c (
+   value('Lavender SA'),
+   order(566),
+   active(false)
+);

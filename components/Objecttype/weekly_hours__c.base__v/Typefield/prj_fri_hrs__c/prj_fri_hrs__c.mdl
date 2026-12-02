@@ -1,0 +1,4 @@
+Typefield prj_fri_hrs__c (
+   source('standard'),
+   required(false)
+);

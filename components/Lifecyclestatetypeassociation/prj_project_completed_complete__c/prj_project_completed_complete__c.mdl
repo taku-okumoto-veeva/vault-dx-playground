@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation prj_project_completed_complete__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.prj_project_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.completed_state__c'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

@@ -1,0 +1,5 @@
+Picklistentry depth_of_despair__c (
+   value('Depth of Despair'),
+   order(26),
+   active(true)
+);

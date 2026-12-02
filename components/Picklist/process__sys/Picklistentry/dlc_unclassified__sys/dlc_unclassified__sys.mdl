@@ -1,5 +1,5 @@
 Picklistentry dlc_unclassified__sys (
    value('Unclassified'),
-   order(22),
+   order(23),
    active(true)
 );

@@ -1,0 +1,5 @@
+Picklistentry prj_configuration_specialist__c (
+   value('Configuration Specialist'),
+   order(1),
+   active(true)
+);

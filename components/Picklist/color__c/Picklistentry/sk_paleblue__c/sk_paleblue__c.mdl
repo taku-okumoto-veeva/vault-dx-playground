@@ -1,0 +1,5 @@
+Picklistentry sk_paleblue__c (
+   value('Pale Blue SK'),
+   order(568),
+   active(true)
+);

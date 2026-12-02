@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation prj_weekly_approved_complete__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.prj_weekly_hours_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.approved_state__c'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

@@ -1,0 +1,5 @@
+Picklistentry sky_blue_kc__c (
+   value('Sky Blue KC'),
+   order(578),
+   active(false)
+);
