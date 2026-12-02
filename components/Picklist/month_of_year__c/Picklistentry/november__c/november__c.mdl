@@ -1,0 +1,5 @@
+Picklistentry november__c (
+   value('November'),
+   order(10),
+   active(true)
+);

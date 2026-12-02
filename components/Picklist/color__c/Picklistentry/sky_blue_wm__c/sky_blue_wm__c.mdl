@@ -1,0 +1,5 @@
+Picklistentry sky_blue_wm__c (
+   value('Sky Blue WM'),
+   order(561),
+   active(false)
+);

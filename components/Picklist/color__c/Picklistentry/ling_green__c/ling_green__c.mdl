@@ -1,0 +1,5 @@
+Picklistentry ling_green__c (
+   value('ling-green'),
+   order(553),
+   active(false)
+);

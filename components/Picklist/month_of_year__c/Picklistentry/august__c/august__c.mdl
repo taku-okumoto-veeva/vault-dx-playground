@@ -1,0 +1,5 @@
+Picklistentry august__c (
+   value('August'),
+   order(7),
+   active(true)
+);

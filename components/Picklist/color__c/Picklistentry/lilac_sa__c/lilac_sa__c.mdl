@@ -1,0 +1,5 @@
+Picklistentry lilac_sa__c (
+   value('Lilac SA'),
+   order(565),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry y_2022__c (
+   value('2022'),
+   order(29),
+   active(true)
+);

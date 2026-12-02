@@ -1,0 +1,5 @@
+Picklistentry green_as__c (
+   value('Green AS'),
+   order(576),
+   active(false)
+);

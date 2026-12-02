@@ -1,0 +1,5 @@
+Objectlifecyclepermission editor_edit__c (
+   states('Objectlifecyclestate.planned_state__c'),
+   role('Objectlifecyclerole.editor__v'),
+   permission('Edit')
+);

@@ -1,5 +1,5 @@
 Picklistentry jt_oceanblue__c (
    value('jt-oceanblue'),
-   order(551),
-   active(true)
+   order(555),
+   active(false)
 );

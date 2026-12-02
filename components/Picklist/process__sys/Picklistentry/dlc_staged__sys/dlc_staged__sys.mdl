@@ -1,5 +1,5 @@
 Picklistentry dlc_staged__sys (
    value('Staged'),
-   order(19),
+   order(20),
    active(true)
 );

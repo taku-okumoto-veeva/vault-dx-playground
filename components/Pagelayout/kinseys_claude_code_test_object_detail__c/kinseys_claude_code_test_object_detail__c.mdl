@@ -1,0 +1,8 @@
+RECREATE Pagelayout kinseys_claude_code_test_object_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Kinsey''s Claude Code Test Object Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

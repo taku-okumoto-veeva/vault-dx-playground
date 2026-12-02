@@ -1,0 +1,6 @@
+Objectlifecyclepermission owner_edit__c (
+   states('Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+   role('Objectlifecyclerole.owner__v'),
+   permission('Edit')
+);

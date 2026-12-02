@@ -1,0 +1,5 @@
+Picklistentry magenta_ads__c (
+   value('Magenta ADS'),
+   order(562),
+   active(false)
+);

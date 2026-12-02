@@ -1,0 +1,7 @@
+Objectlifecyclepermission editor_read__c (
+   states('Objectlifecyclestate.approved_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.submitted_state__c'),
+   role('Objectlifecyclerole.editor__v'),
+   permission('Read')
+);

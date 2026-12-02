@@ -1,0 +1,5 @@
+Picklistentry black__c (
+   value('Black'),
+   order(554),
+   active(true)
+);

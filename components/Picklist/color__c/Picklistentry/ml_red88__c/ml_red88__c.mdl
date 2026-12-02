@@ -1,0 +1,5 @@
+Picklistentry ml_red88__c (
+   value('ml-red88'),
+   order(556),
+   active(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry amber_yellow_jl__c (
+   value('Amber Yellow JL'),
+   order(573),
+   active(false)
+);

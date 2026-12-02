@@ -1,0 +1,7 @@
+Objectlifecyclepermission viewer_read__c (
+   states('Objectlifecyclestate.approved_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.submitted_state__c'),
+   role('Objectlifecyclerole.viewer__v'),
+   permission('Read')
+);

@@ -1,0 +1,4 @@
+Typefield prj_total_hours__c (
+   source('standard'),
+   required(false)
+);

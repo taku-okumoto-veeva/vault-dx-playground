@@ -1,0 +1,5 @@
+Picklistentry purple_jcc__c (
+   value('Purple JCC'),
+   order(571),
+   active(false)
+);

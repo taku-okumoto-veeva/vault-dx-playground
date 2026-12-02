@@ -1,0 +1,5 @@
+Picklistentry fireball_fuschia_tdv__c (
+   value('Fireball Fuschia TDV'),
+   order(560),
+   active(false)
+);

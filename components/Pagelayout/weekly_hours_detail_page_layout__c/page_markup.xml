@@ -1,0 +1,31 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.weekly_hours__c">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="last_initiated_by__sys" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="prj_staffing__c" />
+            <vault:field reference="prj_project__c" />
+            <vault:field reference="prj_week_starting__c" />
+            <vault:field reference="prj_mon_hrs__c" />
+            <vault:field reference="prj_tue_hrs__c" />
+            <vault:field reference="prj_wed_hrs__c" />
+            <vault:field reference="prj_thu_hrs__c" />
+            <vault:field reference="prj_fri_hrs__c" />
+            <vault:field reference="prj_sat_hrs__c" />
+            <vault:field reference="prj_sun_hrs__c" />
+            <vault:field reference="prj_total_hours__c" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

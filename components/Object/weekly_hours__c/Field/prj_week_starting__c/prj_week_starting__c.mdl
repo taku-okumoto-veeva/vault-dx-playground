@@ -1,0 +1,17 @@
+Field prj_week_starting__c (
+   label('Week Starting'),
+   type('Date'),
+   active(true),
+   description('First day of the reporting week.'),
+   required(true),
+   help_content(),
+   list_column(true),
+   order(4),
+   no_copy(false),
+   lookup_relationship_name(),
+   lookup_source_field(),
+   encrypted(false),
+   editable(true),
+   rollup(false),
+   control_binding()
+);

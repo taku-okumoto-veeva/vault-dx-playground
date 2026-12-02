@@ -1,0 +1,5 @@
+Picklistentry y_2025__c (
+   value('2025'),
+   order(32),
+   active(true)
+);

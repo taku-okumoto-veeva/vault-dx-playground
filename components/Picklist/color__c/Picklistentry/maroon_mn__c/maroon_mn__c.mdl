@@ -1,0 +1,5 @@
+Picklistentry maroon_mn__c (
+   value('Maroon MN'),
+   order(558),
+   active(false)
+);

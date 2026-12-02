@@ -1,0 +1,5 @@
+Picklistentry cc_white__c (
+   value('cc-white'),
+   order(582),
+   active(true)
+);

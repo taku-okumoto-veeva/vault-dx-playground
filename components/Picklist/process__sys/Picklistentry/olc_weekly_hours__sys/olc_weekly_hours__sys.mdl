@@ -1,0 +1,5 @@
+Picklistentry olc_weekly_hours__sys (
+   value('Weekly Hours'),
+   order(28),
+   active(true)
+);

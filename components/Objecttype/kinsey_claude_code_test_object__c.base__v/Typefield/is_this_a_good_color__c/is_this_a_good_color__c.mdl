@@ -1,0 +1,4 @@
+Typefield is_this_a_good_color__c (
+   source('standard'),
+   required(false)
+);

@@ -1,0 +1,5 @@
+Picklistentry blue_ijt__c (
+   value('Blue IJT'),
+   order(569),
+   active(false)
+);

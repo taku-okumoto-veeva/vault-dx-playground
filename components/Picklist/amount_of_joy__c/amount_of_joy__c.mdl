@@ -27,6 +27,7 @@ RECREATE Picklist amount_of_joy__c (
    Picklistentry(@Picklistentry/elevated_joy_psp__c.mdl),
    Picklistentry(@Picklistentry/extremely_pure_bliss_lh__c.mdl),
    Picklistentry(@Picklistentry/heavenly__c.mdl),
+   Picklistentry(@Picklistentry/depth_of_despair__c.mdl),
    system_managed(false),
    order_type('order_asc__sys')
 );
